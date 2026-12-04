@@ -1,0 +1,29 @@
+# Mobile new grad jobs and internships in the US
+
+[← All jobs](../README.md)
+
+Mobile jobs open to people in the US: remote, hybrid and on-site.
+
+3 jobs from the last 14 days, newest first. Updated 2026-12-04 09:47 UTC.
+
+| Job | Location | Salary | Posted | Links |
+|:--|:--|:--|:--:|:--|
+| **Software Engineer Intern - iOS**<br>Robinhood<br>Summer 2027<br>Swift, iOS, UIKit, Lottie | Menlo Park, CA · Hybrid | $51K–$60K | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-intern-ios-robinhood-6b0eba28254fdccafc4d9bf8?utm_source=github-new-grad)<br>[Apply Directly](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) |
+| **Software Developer**<br>Tech(X)- Techximius<br>Java, Kotlin, C++, Linux | Aberdeen, MD · On-site | $65K–$70K | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-developer-tech-x-techximius-corp-6b0f9d67254fdccafc542156?utm_source=github-new-grad)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5679011-4da5-4ba3-a1f4-2417709e7e3f&jobId=680945) |
+| **Developer I iOS**<br>Copeland<br>Swift, Objective-C, REST, MySQL | US · Hybrid | — | 9d | [Details & Match](https://jobs.codemind.site/jobs/developer-i-ios-copeland-6b0697a01f51b98df41544fb?utm_source=github-new-grad)<br>[Apply Directly](https://copeland.wd5.myworkdayjobs.com/Copeland_External_Careers_Page/job/Pune-India/Developer-I-iOS_JR119133) |
+
+**[Browse All 6,820 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+
+---
+
+## Data methodology
+
+- **Source:** software engineering jobs read from employers' own career sites and applicant tracking systems, posted in the last 14 days. Job boards and aggregators are not used.
+- **Checks:** a real employer, a software role, open to people in the US (remote, hybrid or on-site), and either an internship or co-op whose term has not ended, or a new-grad or junior role. Internships and permanent jobs are kept in separate sections. The term and visa sponsorship are shown only when the posting states them; a graduation date is not read.
+- **Selection:** this repo publishes up to 60% of the eligible jobs; the rest are on [CodeMind](https://jobs.codemind.site/new-grad?utm_source=github-new-grad). A job is in or out by a fixed hash of its id, the same on every update and in every CodeMind repo, so the selection does not rotate and spreads evenly over fields, levels, work types and employers. Exclusive Jobs follow the same selection and are listed without their employer. The complete set is on CodeMind and through the [Developer API](https://jobs.codemind.site/developers?utm_source=github-new-grad).
+- **Salary:** shown as the posting states it (a yearly range, an hourly or monthly rate). The statistics use yearly US-dollar ranges only, at the middle of each range.
+- **Updates:** rebuilt twice a day. A job that closes, or is older than 14 days, leaves at the next update.
+
+*Apply Directly* opens the employer's own posting. *Details & Match* opens the job on [CodeMind Jobs](https://jobs.codemind.site/?utm_source=github-new-grad), which shows how well your resume matches it.
+
+[← All jobs](../README.md) · [Report a job](https://github.com/codemind-hq/new-grad-software-jobs/issues/new?template=report-a-job.md)
