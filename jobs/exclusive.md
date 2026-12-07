@@ -4,18 +4,18 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-new-grad) shows the employer and the link to apply.
 
-6 jobs from the last 14 days, newest first. Updated 2026-12-04 09:47 UTC.
+6 jobs from the last 14 days, newest first. Updated 2026-12-07 13:53 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Remote Associate Data Analytics Engineer**<br>Python, SQL, GCP, AWS | Remote (US) | $33–$37/hr | today | [View Job](https://jobs.codemind.site/jobs/remote-associate-data-analytics-engineer-6b11cefe2ecacd37dc61c751?utm_source=github-new-grad) |
-| **Junior DevSecOps Engineer – Federal Programs**<br>Linux, Bash, Python, Git | Remote (US) | $100K–$125K | today | [View Job](https://jobs.codemind.site/jobs/junior-devsecops-engineer-federal-programs-6b11d1752ecacd37dc61df38?utm_source=github-new-grad) |
-| **Web Developer - Rails - Full Stack**<br>Git, Linux, HTML, CSS | Remote (US) | — | 1d | [View Job](https://jobs.codemind.site/jobs/web-developer-rails-full-stack-6b0ff6091d3937a233ecd223?utm_source=github-new-grad) |
-| **Web Developer - Internship**<br>Python, Flask, JavaScript, HTML | Remote (US) | — | 1d | [View Job](https://jobs.codemind.site/jobs/web-developer-internship-6b0ff6091d3937a233ecd21d?utm_source=github-new-grad) |
-| **Backend Developer Intern**<br>Python, Java, Node.js, Flask | Remote (US) | — | 1d | [View Job](https://jobs.codemind.site/jobs/backend-developer-intern-6b0ff6091d3937a233ecd205?utm_source=github-new-grad) |
-| **Android Developer - Internship**<br>Java, Android, Kotlin, Gradle | Remote (US) | — | 1d | [View Job](https://jobs.codemind.site/jobs/android-developer-internship-6b0ff6091d3937a233ecd1fd?utm_source=github-new-grad) |
+| **Junior ServiceNow Developer**<br>ServiceNow, JavaScript, REST, API | Remote (US) | — | today | [View Job](https://jobs.codemind.site/jobs/junior-servicenow-developer-6b16a1dcd0a35c3911e08070?utm_source=github-new-grad) |
+| **Remote**<br>JavaScript, TypeScript, React, Node.js | Remote (US) | $180K–$250K | today | [View Job](https://jobs.codemind.site/jobs/remote-6b15e3af8fca2b4b18c7ecd7?utm_source=github-new-grad) |
+| **Remote Associate Data Analytics Engineer**<br>Python, SQL, GCP, AWS | Remote (US) | $33–$37/hr | 3d | [View Job](https://jobs.codemind.site/jobs/remote-associate-data-analytics-engineer-6b11cefe2ecacd37dc61c751?utm_source=github-new-grad) |
+| **Junior DevSecOps Engineer – Federal Programs**<br>Linux, Bash, Python, Git | Remote (US) | $100K–$125K | 3d | [View Job](https://jobs.codemind.site/jobs/junior-devsecops-engineer-federal-programs-6b11d1752ecacd37dc61df38?utm_source=github-new-grad) |
+| **Android Developer - Internship**<br>Java, Android, Kotlin, Gradle | Remote (US) | — | 5d | [View Job](https://jobs.codemind.site/jobs/android-developer-internship-6b0ff6091d3937a233ecd1fd?utm_source=github-new-grad) |
+| **Web Developer - Rails - Full Stack**<br>Git, Linux, HTML, CSS | Remote (US) | — | 5d | [View Job](https://jobs.codemind.site/jobs/web-developer-rails-full-stack-6b0ff6091d3937a233ecd223?utm_source=github-new-grad) |
 
-**[Browse All 6,820 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,670 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 
