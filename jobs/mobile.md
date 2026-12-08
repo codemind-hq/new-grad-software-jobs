@@ -4,17 +4,18 @@
 
 Mobile jobs open to people in the US: remote, hybrid and on-site.
 
-5 jobs from the last 14 days, newest first. Updated 2026-12-08 00:00 UTC.
+6 jobs from the last 14 days, newest first. Updated 2026-12-08 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Digital Android Software Engineer**<br>Citi<br>Kotlin, OOP, Android, XML | IRVING, TX +1 · Hybrid | $85K–$118K | 3d | [Details & Match](https://jobs.codemind.site/jobs/digital-android-software-engineer-citi-6b12fb89a4f326aad4f76b90?utm_source=github-new-grad)<br>[Apply Directly](https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Digital-Android-Software-Engineer_261011577-1/apply?source=Eightfold&src=Eightfold) |
-| **Software Engineer Intern - iOS**<br>Robinhood<br>Summer 2027<br>Swift, iOS, UIKit, Lottie | Menlo Park, CA · Hybrid | $51K–$60K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-intern-ios-robinhood-6b0eba28254fdccafc4d9bf8?utm_source=github-new-grad)<br>[Apply Directly](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) |
-| **Software Developer**<br>Tech(X)- Techximius<br>Java, Kotlin, C++, Linux | Aberdeen, MD · On-site | $65K–$70K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-developer-tech-x-techximius-corp-6b0f9d67254fdccafc542156?utm_source=github-new-grad)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5679011-4da5-4ba3-a1f4-2417709e7e3f&jobId=680945) |
+| **Junior Mobile App Developer (Smart Assist 1–4 years)**<br>ADDMORE Outsourcing<br>React Native, Flutter, Swift, Kotlin | Remote (US) | — | today | [Details & Match](https://jobs.codemind.site/jobs/junior-mobile-app-developer-smart-assist-1-4-years-addmore-outsourcing-inc-6b16b1af298faf01d3bf892e?utm_source=github-new-grad)<br>[Apply Directly](https://www.careers-page.com/addmore-services/job/W39YR6Y6) |
+| **Digital Android Software Engineer**<br>Citi<br>Kotlin, OOP, Android, XML | IRVING, TX +1 · Hybrid | $85K–$118K | 4d | [Details & Match](https://jobs.codemind.site/jobs/digital-android-software-engineer-citi-6b12fb89a4f326aad4f76b90?utm_source=github-new-grad)<br>[Apply Directly](https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Digital-Android-Software-Engineer_261011577-1/apply?source=Eightfold&src=Eightfold) |
+| **Software Engineer Intern - iOS**<br>Robinhood<br>Summer 2027<br>Swift, iOS, UIKit, Lottie | Menlo Park, CA · Hybrid | $51K–$60K | 7d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-intern-ios-robinhood-6b0eba28254fdccafc4d9bf8?utm_source=github-new-grad)<br>[Apply Directly](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) |
+| **Software Developer**<br>Tech(X)- Techximius<br>Java, Kotlin, C++, Linux | Aberdeen, MD · On-site | $65K–$70K | 7d | [Details & Match](https://jobs.codemind.site/jobs/software-developer-tech-x-techximius-corp-6b0f9d67254fdccafc542156?utm_source=github-new-grad)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5679011-4da5-4ba3-a1f4-2417709e7e3f&jobId=680945) |
 | **Product Engineer Intern, Mobile**<br>Clera<br>Flutter, Firebase, Swift, Kotlin | Remote (US) | $4K–$8K/mo | 11d | [Details & Match](https://jobs.codemind.site/jobs/product-engineer-intern-mobile-clera-6b0851fde5429920bde430de?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.ashbyhq.com/Clera/dc18d62b-baf7-4cc1-8bda-7f8985fe10de/application) |
-| **Developer I iOS**<br>Copeland<br>Swift, Objective-C, REST, MySQL | US · Hybrid | — | 12d | [Details & Match](https://jobs.codemind.site/jobs/developer-i-ios-copeland-6b0697a01f51b98df41544fb?utm_source=github-new-grad)<br>[Apply Directly](https://copeland.wd5.myworkdayjobs.com/Copeland_External_Careers_Page/job/Pune-India/Developer-I-iOS_JR119133) |
+| **Developer I iOS**<br>Copeland<br>Swift, Objective-C, REST, MySQL | US · Hybrid | — | 13d | [Details & Match](https://jobs.codemind.site/jobs/developer-i-ios-copeland-6b0697a01f51b98df41544fb?utm_source=github-new-grad)<br>[Apply Directly](https://copeland.wd5.myworkdayjobs.com/Copeland_External_Careers_Page/job/Pune-India/Developer-I-iOS_JR119133) |
 
-**[Browse All 6,741 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,729 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 
