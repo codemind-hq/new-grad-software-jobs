@@ -6,12 +6,12 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 
 | Jobs | |
 |:--|--:|
-| [US Entry-Level software jobs on CodeMind](https://jobs.codemind.site/new-grad?utm_source=github-new-grad) | **6,729** |
-| Jobs in this repo | **420** |
+| [US Entry-Level software jobs on CodeMind](https://jobs.codemind.site/new-grad?utm_source=github-new-grad) | **6,664** |
+| Jobs in this repo | **417** |
 
-65 remote · 93 hybrid · 262 on-site · 5 Exclusive · 69% state a salary · Updated 2026-12-09 00:00 UTC
+68 remote · 91 hybrid · 258 on-site · 3 Exclusive · 69% state a salary · Updated 2026-12-09 12:00 UTC
 
-**[Browse All 6,729 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,664 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ⭐ **Star this repo** to keep it one click away in your GitHub stars: new jobs land twice a day, each with its skills, its salary when stated, and a link to apply on the employer's own site.
 
@@ -19,18 +19,18 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 
 ## Browse
 
-**Work type:** [Remote](jobs/remote.md) 65 · [Hybrid](jobs/hybrid.md) 93 · [On-site](jobs/onsite.md) 262  
-**Type:** [New grad & entry level](jobs/new-grad.md) 241 · [Internships](jobs/internships.md) 179  
-**Exclusive:** [Exclusive Jobs](jobs/exclusive.md) 5
+**Work type:** [Remote](jobs/remote.md) 68 · [Hybrid](jobs/hybrid.md) 91 · [On-site](jobs/onsite.md) 258  
+**Type:** [New grad & entry level](jobs/new-grad.md) 239 · [Internships](jobs/internships.md) 178  
+**Exclusive:** [Exclusive Jobs](jobs/exclusive.md) 3
 
 | Field | Jobs | Field | Jobs |
 |:--|--:|:--|--:|
-| [Backend](jobs/backend.md) | 46 | [Full Stack](jobs/fullstack.md) | 35 |
+| [Backend](jobs/backend.md) | 43 | [Full Stack](jobs/fullstack.md) | 40 |
 | [Frontend](jobs/frontend.md) | 9 | [Mobile](jobs/mobile.md) | 7 |
-| [Data Engineering](jobs/data.md) | 50 | [ML / AI](jobs/ml-ai.md) | 54 |
-| [DevOps / SRE](jobs/devops.md) | 27 | [Security](jobs/security.md) | 18 |
-| [QA / Test](jobs/qa.md) | 25 | [Embedded](jobs/embedded.md) | 46 |
-| [Software Engineer](jobs/software.md) | 103 |  |  |
+| [Data Engineering](jobs/data.md) | 50 | [ML / AI](jobs/ml-ai.md) | 52 |
+| [DevOps / SRE](jobs/devops.md) | 27 | [Security](jobs/security.md) | 19 |
+| [QA / Test](jobs/qa.md) | 24 | [Embedded](jobs/embedded.md) | 49 |
+| [Software Engineer](jobs/software.md) | 97 |  |  |
 
 ## Related Job Boards
 
@@ -40,9 +40,13 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Data Infra Engineer, New Grad**<br>NewsBreak<br>Python, Java, Scala, SQL | Mountain View, CA · On-site | $135K–$155K | today | [Details & Match](https://jobs.codemind.site/jobs/data-infra-engineer-new-grad-newsbreak-6b18dd2c01da7354e17d2aac?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/newsbreak/jobs/4735080006) |
 | **Space Systems Cybersecurity and Assessments Engineer**<br>Aero<br>Linux, Unix, TCP/IP, IPsec | Colorado Springs, CO · On-site | $82K–$123K | today | [Details & Match](https://jobs.codemind.site/jobs/space-systems-cybersecurity-and-assessments-engineer-aero-6b188e8601da7354e17aa22a?utm_source=github-new-grad)<br>[Apply Directly](https://aero.wd5.myworkdayjobs.com/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Systems-Cybersecurity-and-Assessments-Engineer_R017415) |
+| **AI Applied Engineer Jr**<br>Artefact North America<br>Python, TypeScript, SQL, Machine Learning | NY · On-site | $85K | today | [Details & Match](https://jobs.codemind.site/jobs/ai-applied-engineer-jr-artefact-north-america-6b18e55601da7354e17d6ac2?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/artefactnoram/jobs/8977341002) |
 | **Cyber Systems Security Engineering - E2**<br>Lockheed Martin<br>Linux, Python, Bash, PowerShell | Liverpool, NY · On-site | $81K–$151K | today | [Details & Match](https://jobs.codemind.site/jobs/cyber-systems-security-engineering-e2-lockheed-martin-6b18708e01da7354e179b0e2?utm_source=github-new-grad)<br>[Apply Directly](https://lockheedmartin.eightfold.ai/careers/job/996478305112) |
+| **Flight Software Engineer I**<br>Quantum Space<br>Linux, C++, Java, C# | Rockville, MD +2 · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/flight-software-engineer-i-quantum-space-6b18b93301da7354e17bfca9?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009) |
 | **Test Engineer 1-4 (NRN - 020)**<br>SageCor Solutions<br>Agile, Jira | Annapolis Junction, MD · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/test-engineer-1-4-nrn-020-sagecor-solutions-6b18622c01da7354e1793484?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.jobvite.com/sagecor/job/oG1cBfwe) |
+| **Telemetry Engineer I**<br>Cyderes<br>GCP, RBAC, Linux, PowerShell | US · Hybrid | — | today | [Details & Match](https://jobs.codemind.site/jobs/telemetry-engineer-i-cyderes-6b18ae4d01da7354e17bac57?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.lever.co/cyderes/a14ef060-3d3e-4aa9-befd-5c916fd3dd56/apply) |
 | **Software Developer I**<br>Iowa State University<br>C#, .NET, SQL, REST | Ames, IA · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/software-developer-i-iowa-state-university-6b185e3001da7354e1790e6b?utm_source=github-new-grad)<br>[Apply Directly](https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20356) |
 | **Junior Software Engineer**<br>GRVTY<br>Python, TensorFlow, React, JavaScript | Cambridge, MA · On-site | $90K–$100K | today | [Details & Match](https://jobs.codemind.site/jobs/junior-software-engineer-grvty-6b186f5a01da7354e179a7ca?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/grvty/jobs/4541078009) |
 | **Software Engineer I**<br>Pathward<br>Agile, Salesforce, Workday | Remote (US) | $60K–$101K | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-i-pathward-6b1868e501da7354e1796e70?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/pathward/jobs/6275418004) |
@@ -53,8 +57,10 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 | **Analytics Engineer I**<br>Thorlabs<br>Power BI, Microsoft Fabric, SQL, Python | Newton, NJ · On-site | $85K–$90K | today | [Details & Match](https://jobs.codemind.site/jobs/analytics-engineer-i-thorlabs-6b183be401da7354e177e49c?utm_source=github-new-grad)<br>[Apply Directly](https://apply.workable.com/thorlabs/j/40BC2A67B2) |
 | **NOC Engineer I**<br>Segra | Columbia, SC +1 · Hybrid | $64K–$80K | today | [Details & Match](https://jobs.codemind.site/jobs/noc-engineer-i-segra-6b182c6f01da7354e17769bc?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/lumos/CANDIDATEPORTAL/jobs/9795/apply) |
 | **Senior Associate, Software Engineer**<br>L3harris<br>C++, C#, C, Java | Cape Canaveral AF Station, FL · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-associate-software-engineer-l3harris-6b18158601da7354e1767c3f?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.l3harris.com/job/Cape-Canaveral-AF-Station-Senior-Associate%2C-Software-Engineer-FL-32920/1456717700/) |
-| **Software Engineer I**<br>Horace Mann<br>CI/CD | Remote (US) | $67K–$92K | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-i-horace-mann-6b18404b01da7354e17807f5?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6278465004) |
-| **Associate Application Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC)**<br>GuidePoint Security<br>SAST, DAST, API Security, CI/CD | Remote (US) | — | today | [Details & Match](https://jobs.codemind.site/jobs/associate-application-security-engineer-mid-atlantic-region-remote-in-va-md-pa-n-6b17581b298faf01d3c526b5?utm_source=github-new-grad)<br>[Apply Directly](https://boards.greenhouse.io/guidepointsecurity/jobs/6282580004?gh_jid=6282580004) |
+| **Software Engineer I**<br>Horace Mann<br>CI/CD | Remote (US) | $67K–$92K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-i-horace-mann-6b18404b01da7354e17807f5?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6278465004) |
+| **Junior Software Engineer**<br>Schnucks<br>JavaScript, TypeScript, React, Node.js | Schnucks Store Support Center · Hybrid | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/junior-software-engineer-schnucks-6b18e0ce01da7354e17d48e9?utm_source=github-new-grad)<br>[Apply Directly](https://schnucks.wd5.myworkdayjobs.com/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/Junior-Software-Engineer_R-0045538) |
+| **Junior Full Stack Developer**<br>Schnucks<br>HTML, CSS, Sass, JavaScript | Schnucks Store Support Center · Hybrid | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/junior-full-stack-developer-schnucks-6b18e0ce01da7354e17d48e3?utm_source=github-new-grad)<br>[Apply Directly](https://schnucks.wd5.myworkdayjobs.com/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/Junior-Full-Stack-Developer_R-0045537) |
+| **Associate Application Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC)**<br>GuidePoint Security<br>SAST, DAST, API Security, CI/CD | Remote (US) | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/associate-application-security-engineer-mid-atlantic-region-remote-in-va-md-pa-n-6b17581b298faf01d3c526b5?utm_source=github-new-grad)<br>[Apply Directly](https://boards.greenhouse.io/guidepointsecurity/jobs/6282580004?gh_jid=6282580004) |
 | **RF Test Systems Engineer I – Test Software**<br>RTX<br>C, C++, C#, Jira | Mckinney, TX · On-site | $57K–$109K | 1d | [Details & Match](https://jobs.codemind.site/jobs/rf-test-systems-engineer-i-test-software-rtx-6b186b8f01da7354e1798c77?utm_source=github-new-grad)<br>[Apply Directly](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WZS--2501-W-University-Dr--WZS-BLDG/RF-Test-Systems-Engineer-I---Test-Software_01893399) |
 | **Software Engineer I, Mission Systems**<br>RTX<br>C++, Python, Agile, Test Automation | Fullerton, CA · On-site | $63K–$120K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-i-mission-systems-onsite-rtx-6b184ea301da7354e17894f4?utm_source=github-new-grad)<br>[Apply Directly](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CA-FULLERTON-675--1801-Hughes-Dr--BLDG-675/Software-Engineer-I--Mission-Systems--Onsite-_01893685) |
 | **Engineer I, Machine Learning**<br>Persona AI | Houston, TX · On-site | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/engineer-i-machine-learning-persona-ai-6b18616801da7354e17921c5?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.ashbyhq.com/persona.ai/1835440e-bd08-4c06-a0f5-4865017c7376/application) |
@@ -64,23 +70,19 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 | **Remote \| Junior Machine Learning Engineer**<br>24-MAG<br>Python, Machine Learning, Data Pipelines | Remote (US) | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/remote-junior-machine-learning-engineer-24-mag-6b17301e298faf01d3c3edec?utm_source=github-new-grad)<br>[Apply Directly](https://www.careers-page.com/24-mag/job/6384YV7W) |
 | **Software Engineer - Android**<br>PayPal<br>Android, Kotlin, REST, OOP | New York, NY +1 · Hybrid | $117K–$173K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-android-paypal-6b172686298faf01d3c3a48f?utm_source=github-new-grad)<br>[Apply Directly](https://paypal.eightfold.ai/careers/job/274923558935) |
 | **Palantir Foundry Engineer I**<br>Guidehouse<br>Python, SQL, PySpark, Azure | TX · On-site | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/palantir-foundry-engineer-i-guidehouse-6b171083298faf01d3c2c6a1?utm_source=github-new-grad)<br>[Apply Directly](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---TX-San-Antonio/Palantir-Foundry-Engineer-I_42897) |
-| **Full Stack Software Engineer (Components - Software Tools)**<br>SpaceX<br>Python, TypeScript, JavaScript, C# | Hawthorne, CA · On-site | $145K–$195K | 1d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-software-engineer-components-software-tools-spacex-6b171479298faf01d3c2e01d?utm_source=github-new-grad)<br>[Apply Directly](https://boards.greenhouse.io/spacex/jobs/8974631002?gh_jid=8974631002) |
-| **Junior Full Stack Engineer**<br>Northmarq<br>API, SQL, Git, Azure | Minneapolis, MN · Hybrid | $75K–$90K | 1d | [Details & Match](https://jobs.codemind.site/jobs/junior-full-stack-engineer-northmarq-6b1758cb298faf01d3c52a78?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/northmarq/jobs/5504138008) |
-| **Cloud Engineer Graduate**<br>Hpe<br>C, C++, Python, JavaScript | Sunnyvale, CA · Hybrid | $96K–$194K | 1d | [Details & Match](https://jobs.codemind.site/jobs/cloud-engineer-graduate-hpe-6b170369298faf01d3c270be?utm_source=github-new-grad)<br>[Apply Directly](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Engineer-Graduate_1218395-2) |
-| **F-15 Mission Systems Associate Software Engineer**<br>Boeing<br>C, C++, C#, Python | MO · On-site | $99K–$135K | 1d | [Details & Match](https://jobs.codemind.site/jobs/f-15-mission-systems-associate-software-engineer-boeing-6b16ffe7298faf01d3c2559f?utm_source=github-new-grad)<br>[Apply Directly](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/F-15-Mission-Systems-Associate-Software-Engineer_JR2026529225-1) |
-| **Applied AI Developer**<br>Magna International<br>AI, LLM, Python, Flask | US · On-site | $90K–$100K | 1d | [Details & Match](https://jobs.codemind.site/jobs/applied-ai-developer-magna-international-6b16e6d4298faf01d3c18388?utm_source=github-new-grad)<br>[Apply Directly](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Newmarket-Ontario-CA/Applied-AI-Developer_R00271042) |
-| **Software Engineer (Modeling &amp; Simulation)**<br>Lockheed Martin<br>C++, Java, Python, Linux | Mount Laurel, NJ · On-site | $75K–$143K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-modeling-simulation-lockheed-martin-6b16df4d298faf01d3c146cc?utm_source=github-new-grad)<br>[Apply Directly](https://lockheedmartin.eightfold.ai/careers/job/996478247901) |
 
-The 30 newest of 241: [all new grad & entry level →](jobs/new-grad.md)
+The 30 newest of 239: [all new grad & entry level →](jobs/new-grad.md)
 
 ## Internships
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Intern - Software Release Management**<br>RAVE Aerospace | Brea, CA · On-site | $26–$27/hr | today | [Details & Match](https://jobs.codemind.site/jobs/intern-software-release-management-rave-aerospace-llc-6b18ad8b01da7354e17ba714?utm_source=github-new-grad)<br>[Apply Directly](https://apply.workable.com/raveaerospace/j/8991373FD4) |
+| **Embedded Software Engineer Intern (Summer**<br>Scout AI<br>Summer 2027<br>C, C++, Embedded Systems, LiDAR | Sunnyvale, CA · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/embedded-software-engineer-intern-summer-scout-ai-6b18c07b01da7354e17c2e3d?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application) |
 | **Information Security Engineering Intern, Detection and Response**<br>LinkedIn<br>Summer 2027<br>Python, Go, Bash, Java | Sunnyvale, CA · Hybrid | $45/hr | today | [Details & Match](https://jobs.codemind.site/jobs/information-security-engineering-intern-detection-and-response-linkedin-6b188f9501da7354e17aaad4?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.smartrecruiters.com/LinkedIn3/744000166069249-information-security-engineering-intern-detection-response-summer-2027?oga=true) |
 | **Intern, Software/Cloud Engineer**<br>L3harris<br>Embedded Software, C++, C#, C | Melbourne, FL · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/intern-software-cloud-engineer-l3harris-6b18692b01da7354e179751f?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.l3harris.com/job/Melbourne-Intern%2C-SoftwareCloud-Engineer-FL-32919/1456927300/) |
 | **Software Engineering Intern**<br>Mercury<br>Summer 2027<br>TypeScript, Haskell, SQL, React | New York, NY +1 · On-site | $55/hr | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineering-intern-mercury-6b188f9501da7354e17aaab9?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/mercury/jobs/6284031004) |
-| **Summer Intern, BS/MS, Machine Learning Engineer**<br>Waymo<br>Summer 2027<br>C++, Python, Machine Learning, Model Evaluation | Mountain View, CA · Hybrid | $60/hr | today | [Details & Match](https://jobs.codemind.site/jobs/summer-intern-bs-ms-machine-learning-engineer-waymo-6b18702d01da7354e179ae51?utm_source=github-new-grad)<br>[Apply Directly](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
+| **Summer Intern, BS/MS, Machine Learning Engineer**<br>Waymo<br>Summer 2027<br>C++, Python, Machine Learning, Model Evaluation | Mountain View, CA · Hybrid | $60–$70/hr | today | [Details & Match](https://jobs.codemind.site/jobs/summer-intern-bs-ms-machine-learning-engineer-waymo-6b18702d01da7354e179ae51?utm_source=github-new-grad)<br>[Apply Directly](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
 | **IT AI Engineering Intern**<br>Lucid Motors<br>Summer 2027<br>Agentic AI, Python, LangGraph, LangChain | Newark, CA · On-site | $41–$57/hr | today | [Details & Match](https://jobs.codemind.site/jobs/it-ai-engineering-intern-lucid-motors-6b188f9501da7354e17aaac5?utm_source=github-new-grad)<br>[Apply Directly](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) |
 | **Summer 2027 Software Engineering Internship**<br>Tmobile<br>Summer 2027<br>API, Data Pipelines, AWS, REST | Frisco, TX · On-site | $27/hr | today | [Details & Match](https://jobs.codemind.site/jobs/summer-2027-software-engineering-internship-tmobile-6b184ef701da7354e1789a1e?utm_source=github-new-grad)<br>[Apply Directly](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ383602) |
 | **Summer 2027 Software Engineering Internship**<br>Tmobile<br>Summer 2027<br>JavaScript, TypeScript, React, Next.js | Frisco, TX · On-site | $27/hr | today | [Details & Match](https://jobs.codemind.site/jobs/summer-2027-software-engineering-internship-tmobile-6b184ef701da7354e1789a09?utm_source=github-new-grad)<br>[Apply Directly](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ382319) |
@@ -89,8 +91,10 @@ The 30 newest of 241: [all new grad & entry level →](jobs/new-grad.md)
 | **Software Engineer Intern**<br>Boston Scientific<br>Java, Python, Generative AI, Agentic AI | Arden Hills, MN · Hybrid | $43K–$74K | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-intern-boston-scientific-6b188e4301da7354e17a9ff8?utm_source=github-new-grad)<br>[Apply Directly](https://bostonscientific.eightfold.ai/careers/job/563602813542891) |
 | **Software Engineer Intern**<br>Oclc<br>OOP, Claude, Prompt Engineering, Java | Dublin, OH · Hybrid | — | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-intern-oclc-6b181ee701da7354e176f177?utm_source=github-new-grad)<br>[Apply Directly](https://wd1.myworkdaysite.com/recruiting/oclc/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996) |
 | **Tactical Software Engineer Intern**<br>Innovative Defense Technologies<br>C++, C, Python, Java | Mount Laurel, NJ · On-site | $28–$34/hr | today | [Details & Match](https://jobs.codemind.site/jobs/tactical-software-engineer-intern-innovative-defense-technologies-6b1865f701da7354e1794dd9?utm_source=github-new-grad)<br>[Apply Directly](https://idtus.pinpointhq.com/en/postings/2fa23021-c1b0-454c-9db3-23a6312a8ff4) |
-| **Intern, Generative AI Software Engineer**<br>Samsung Semiconductor<br>Summer 2027<br>Python, Machine Learning, Deep Learning, LLM | San Jose, CA · On-site | $28–$68/hr | today | [Details & Match](https://jobs.codemind.site/jobs/intern-generative-ai-software-engineer-samsung-semiconductor-6b17aedd298faf01d3c7e308?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) |
-| **ServiceNow SRE Engineer Intern**<br>General Dynamics Mission Systems<br>ServiceNow, API, JavaScript | Dedham, MA · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/servicenow-sre-engineer-intern-general-dynamics-mission-systems-inc-6b18567601da7354e178df46?utm_source=github-new-grad)<br>[Apply Directly](https://careers-gdms.icims.com/jobs/78114/servicenow-sre-engineer-intern/job) |
+| **Intern, Generative AI Software Engineer**<br>Samsung Semiconductor<br>Summer 2027<br>Python, Machine Learning, Deep Learning, LLM | San Jose, CA · On-site | $28–$68/hr | 1d | [Details & Match](https://jobs.codemind.site/jobs/intern-generative-ai-software-engineer-samsung-semiconductor-6b17aedd298faf01d3c7e308?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) |
+| **ServiceNow SRE Engineer Intern**<br>General Dynamics Mission Systems<br>ServiceNow, API, JavaScript | Dedham, MA · On-site | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/servicenow-sre-engineer-intern-general-dynamics-mission-systems-inc-6b18567601da7354e178df46?utm_source=github-new-grad)<br>[Apply Directly](https://careers-gdms.icims.com/jobs/78114/servicenow-sre-engineer-intern/job) |
+| **Machine Learning Engineer Intern, BS/MS - Summer**<br>Marvell<br>Summer 2027<br>Python, CUDA, Networking, Distributed Systems | Santa Clara, CA · On-site | $29–$57/hr | 1d | [Details & Match](https://jobs.codemind.site/jobs/machine-learning-engineer-intern-bs-ms-summer-marvell-6b18dfe001da7354e17d3dd4?utm_source=github-new-grad)<br>[Apply Directly](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Machine-Learning-Engineer-Intern--BS-MS---Summer-2027_2604989) |
+| **Software/Controls Engineering Intern**<br>Jbtm<br>PLC, C, C++, C# | OH · On-site | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-controls-engineering-intern-jbtm-6b18df1b01da7354e17d38cd?utm_source=github-new-grad)<br>[Apply Directly](https://jbtm.wd108.myworkdayjobs.com/JBT_Marel_Career_Site/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1) |
 | **Software Engineer Intern**<br>Trace3<br>Agile | Colorado Springs, CO · On-site | $17–$21/hr | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-intern-trace3-6b178528298faf01d3c688ac?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690) |
 | **Intern - Software Engineering**<br>RAVE Aerospace<br>OOP, C++, Python, C# | Brea, CA · On-site | $30–$31/hr | 1d | [Details & Match](https://jobs.codemind.site/jobs/intern-software-engineering-rave-aerospace-llc-6b174213298faf01d3c462a3?utm_source=github-new-grad)<br>[Apply Directly](https://apply.workable.com/raveaerospace/j/0BCE5B00A6) |
 | **Financial Engineering Intern**<br>MerQube<br>Summer 2027<br>Python, AWS, S3, Lambda | New York, NY · On-site | $25–$30/hr | 1d | [Details & Match](https://jobs.codemind.site/jobs/financial-engineering-intern-merqube-inc-6b176e37298faf01d3c5bdf9?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/merqube/jobs/4734604006) |
@@ -103,45 +107,39 @@ The 30 newest of 241: [all new grad & entry level →](jobs/new-grad.md)
 | **Full Stack Engineering Intern**<br>Nebo<br>Summer 2027<br>HTML, CSS, JavaScript, Rails | Atlanta, GA · Hybrid | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-engineering-intern-nebo-6b173d9d298faf01d3c44316?utm_source=github-new-grad)<br>[Apply Directly](https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern) |
 | **Software Engineer Intern, AI Enablement (USA)**<br>Pinterest<br>Summer 2027<br>Python, Java, JavaScript, TypeScript | Remote (US) | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-intern-ai-enablement-usa-pinterest-6b17134e298faf01d3c2d83b?utm_source=github-new-grad)<br>[Apply Directly](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
 | **Data Governance, Engineering and Analytics - Summer 2027 Intern**<br>iCapital<br>Summer 2027<br>Data Warehousing, REST, ETL, Data Modeling | New York, NY · On-site | $55/hr | 1d | [Details & Match](https://jobs.codemind.site/jobs/data-governance-engineering-and-analytics-summer-2027-intern-icapital-6b1713ae298faf01d3c2d9e5?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002) |
-| **GRC Engineer Intern**<br>Palo Alto Networks<br>API, Authentication, Automation, React | CA · On-site | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/grc-engineer-intern-palo-alto-networks-6b182f2701da7354e1778648?utm_source=github-new-grad)<br>[Apply Directly](https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/GRC-Engineer-Intern_JR-024721) |
-| **Process and Data Analysis Engineer Intern**<br>Wonder<br>Python, Data Visualization | New York, NY · Hybrid | $36/hr | 1d | [Details & Match](https://jobs.codemind.site/jobs/process-and-data-analysis-engineer-intern-wonder-6b182ee601da7354e17780ac?utm_source=github-new-grad)<br>[Apply Directly](https://wonder.wd1.myworkdayjobs.com/WG/job/New-York-NY/Process-and-Data-Analysis-Engineer-Intern_JR101325) |
-| **Software Engineer Intern, Summer**<br>Snapchat<br>Summer 2027<br>iOS, Android | Los Angeles, CA · Hybrid | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-intern-summer-snapchat-6b18268d01da7354e17738c0?utm_source=github-new-grad)<br>[Apply Directly](https://wd1.myworkdaysite.com/recruiting/snapchat/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) |
-| **Software Engineer (OOP) - Intern**<br>Lockheed Martin<br>C++, Java, Python, OOP | Huntsville, AL · On-site | $20–$28/hr | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-oop-intern-lockheed-martin-6b16cf4c298faf01d3c0a03e?utm_source=github-new-grad)<br>[Apply Directly](https://lockheedmartin.eightfold.ai/careers/job/996478226317) |
 
-The 30 newest of 179: [all internships →](jobs/internships.md)
+The 30 newest of 178: [all internships →](jobs/internships.md)
 
 ## Exclusive Jobs
 
-Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-new-grad) shows the employer and the link to apply. [All 5 Exclusive Jobs →](jobs/exclusive.md)
+Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-new-grad) shows the employer and the link to apply. [All 3 Exclusive Jobs →](jobs/exclusive.md)
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Junior ServiceNow Developer**<br>ServiceNow, JavaScript, REST, API | Remote (US) | — | 1d | [View Job](https://jobs.codemind.site/jobs/junior-servicenow-developer-6b16a1dcd0a35c3911e08070?utm_source=github-new-grad) |
 | **Remote**<br>JavaScript, TypeScript, React, Node.js | Remote (US) | $180K–$250K | 2d | [View Job](https://jobs.codemind.site/jobs/remote-6b15e3af8fca2b4b18c7ecd7?utm_source=github-new-grad) |
-| **Remote Associate Data Analytics Engineer**<br>Python, SQL, GCP, AWS | Remote (US) | $33–$37/hr | 5d | [View Job](https://jobs.codemind.site/jobs/remote-associate-data-analytics-engineer-6b11cefe2ecacd37dc61c751?utm_source=github-new-grad) |
 | **Junior DevSecOps Engineer – Federal Programs**<br>Linux, Bash, Python, Git | Remote (US) | $100K–$125K | 5d | [View Job](https://jobs.codemind.site/jobs/junior-devsecops-engineer-federal-programs-6b11d1752ecacd37dc61df38?utm_source=github-new-grad) |
-| **Android Developer - Internship**<br>Java, Android, Kotlin, Gradle | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/android-developer-internship-6b0ff6091d3937a233ecd1fd?utm_source=github-new-grad) |
 
 ## Hiring statistics
 
-From all 716 new-grad, entry-level and internship software jobs open to people in the US that CodeMind read from 441 employers' own career sites in the last 14 days (this list shows a selection of them). Recounted with every update.
+From all 704 new-grad, entry-level and internship software jobs open to people in the US that CodeMind read from 435 employers' own career sites in the last 14 days (this list shows a selection of them). Recounted with every update.
 
 | Field | Jobs | States a salary | Median salary |
 |:--|--:|--:|--:|
-| Software Engineer | 170 | 69% | $95K |
-| ML / AI | 99 | 70% | $124K |
-| Data Engineering | 86 | 67% | $100K |
-| Backend | 76 | 70% | $113K |
-| Embedded | 74 | 76% | $94K |
-| Full Stack | 62 | 56% | $100K |
-| DevOps / SRE | 57 | 72% | $105K |
-| QA / Test | 37 | 76% | — |
-| Security | 31 | 58% | — |
-| Frontend | 15 | 67% | — |
+| Software Engineer | 158 | 73% | $95K |
+| ML / AI | 95 | 68% | $124K |
+| Data Engineering | 87 | 68% | $101K |
+| Embedded | 78 | 73% | $96K |
+| Backend | 75 | 69% | $115K |
+| Full Stack | 65 | 54% | $98K |
+| DevOps / SRE | 53 | 72% | $108K |
+| QA / Test | 36 | 75% | — |
+| Security | 32 | 56% | — |
+| Frontend | 16 | 69% | — |
 | Mobile | 9 | 78% | — |
 
-**Work type:** 13% remote · 23% hybrid · 64% on-site  
-**Type:** 58% new grad & entry level · 42% internships  
+**Work type:** 13% remote · 23% hybrid · 63% on-site  
+**Type:** 57% new grad & entry level · 43% internships  
 **Visa sponsorship:** <1% state they sponsor · 2% state they do not · the rest do not say  
 **Salary:** 69% of jobs state one; the median stated yearly salary is $100K.
 
