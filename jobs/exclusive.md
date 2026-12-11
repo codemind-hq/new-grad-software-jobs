@@ -4,14 +4,15 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-new-grad) shows the employer and the link to apply.
 
-2 jobs from the last 14 days, newest first. Updated 2026-12-11 00:00 UTC.
+3 jobs from the last 14 days, newest first. Updated 2026-12-11 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Quant Developer (Early Career)**<br>Python, SQL | Remote (US) | $120K–$150K | today | [View Job](https://jobs.codemind.site/jobs/quant-developer-early-career-6b1bd3c81cdec84d007c8bb0?utm_source=github-new-grad) |
 | **Junior ServiceNow Developer**<br>ServiceNow, JavaScript, REST, API | Remote (US) | — | 3d | [View Job](https://jobs.codemind.site/jobs/junior-servicenow-developer-6b16a1dcd0a35c3911e08070?utm_source=github-new-grad) |
 | **Remote**<br>JavaScript, TypeScript, React, Node.js | Remote (US) | $180K–$250K | 4d | [View Job](https://jobs.codemind.site/jobs/remote-6b15e3af8fca2b4b18c7ecd7?utm_source=github-new-grad) |
 
-**[Browse All 6,584 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,561 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 
