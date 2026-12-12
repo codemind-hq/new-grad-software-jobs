@@ -4,17 +4,18 @@
 
 New-grad roles and junior jobs open to people in the US: remote, hybrid and on-site. Visa sponsorship is shown when the posting states it.
 
-303 jobs from the last 14 days, newest first. Updated 2026-12-12 00:00 UTC.
+304 jobs from the last 14 days, newest first. Updated 2026-12-12 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Software Development Engineering - Professional II**<br>Fiserv<br>Prompt Engineering, Prototyping, Agentic AI, User Research | Alpharetta, GA · On-site | — | 12d | [Details & Match](https://jobs.codemind.site/jobs/software-development-engineering-professional-ii-fiserv-6b0d876b9116455cddc238b0?utm_source=github-new-grad)<br>[Apply Directly](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Alpharetta-Georgia/Software-Development-Engineering---Professional-II_R-10407128) |
 | **Software/Developer Engineer I**<br>RTX<br>C++, Java, C#, Python | Huntsville, AL · On-site | $57K–$109K | 12d | [Details & Match](https://jobs.codemind.site/jobs/software-developer-engineer-i-onsite-rtx-6b0dda679116455cddc480de?utm_source=github-new-grad)<br>[Apply Directly](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AL-HUNTSVILLE-401--401-Jan-Davis-Dr-NW--JAN-DAVIS-401/Software-Developer-Engineer-I--Onsite-_01878887) |
 | **Senior Data Engineer**<br>The Home Depot<br>SQL, Python, Distributed Systems, Version Control | Remote (US) | $90K–$160K | 12d | [Details & Match](https://jobs.codemind.site/jobs/senior-data-engineer-remote-the-home-depot-6b0e19cf9116455cddc639cc?utm_source=github-new-grad)<br>[Apply Directly](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/GEORGIA---VIRTUAL---GA01/Senior-Data-Engineer--Remote-_Req200364) |
 | **Software Engineer, XR Team**<br>Rivet<br>C#, Git | Bellevue, WA · On-site | — | 13d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-xr-team-rivet-6b0c92df6d9b978491b300fb?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application) |
 
 [← Previous](new-grad-3.md) · Page 4 of 4
 
-**[Browse All 6,658 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,618 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 
