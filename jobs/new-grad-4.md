@@ -4,20 +4,15 @@
 
 New-grad roles and junior jobs open to people in the US: remote, hybrid and on-site. Visa sponsorship is shown when the posting states it.
 
-306 jobs from the last 14 days, newest first. Updated 2026-12-13 12:00 UTC.
+301 jobs from the last 14 days, newest first. Updated 2026-12-14 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Deep Learning Software Engineer, Inference and Model Optimization - New College Grad**<br>NVIDIA<br>Python, PyTorch, Hugging Face, CUDA | Remote (US) | $120K–$299K | 13d | [Details & Match](https://jobs.codemind.site/jobs/deep-learning-software-engineer-inference-and-model-optimization-new-college-gra-6b0e288a9116455cddc68a9a?utm_source=github-new-grad)<br>[Apply Directly](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928/apply?source=Eightfold) |
-| **Associate AI Engineer**<br>PHI Aviation<br>RAG | Lafayette, LA · On-site | — | 13d | [Details & Match](https://jobs.codemind.site/jobs/associate-ai-engineer-phi-aviation-6b0e15b29116455cddc62250?utm_source=github-new-grad)<br>[Apply Directly](https://phigroup.wd12.myworkdayjobs.com/PHIAviationCareers/job/Lafayette-LA/Associate-AI-Engineer_REQ002559) |
-| **Data Engineer II**<br>The Home Depot<br>SQL, Python, BigQuery, Snowflake | Remote (US) | $100K–$150K | 13d | [Details & Match](https://jobs.codemind.site/jobs/data-engineer-ii-remote-the-home-depot-6b0e19cf9116455cddc639c5?utm_source=github-new-grad)<br>[Apply Directly](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/GEORGIA---VIRTUAL---GA01/Data-Engineer-II--Remote-_Req200367) |
-| **Software Development Engineering - Professional II**<br>Fiserv<br>Prompt Engineering, Prototyping, Agentic AI, User Research | Alpharetta, GA · On-site | — | 13d | [Details & Match](https://jobs.codemind.site/jobs/software-development-engineering-professional-ii-fiserv-6b0d876b9116455cddc238b0?utm_source=github-new-grad)<br>[Apply Directly](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Alpharetta-Georgia/Software-Development-Engineering---Professional-II_R-10407128) |
-| **Software/Developer Engineer I**<br>RTX<br>C++, Java, C#, Python | Huntsville, AL · On-site | $57K–$109K | 13d | [Details & Match](https://jobs.codemind.site/jobs/software-developer-engineer-i-onsite-rtx-6b0dda679116455cddc480de?utm_source=github-new-grad)<br>[Apply Directly](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AL-HUNTSVILLE-401--401-Jan-Davis-Dr-NW--JAN-DAVIS-401/Software-Developer-Engineer-I--Onsite-_01878887) |
-| **Senior Data Engineer**<br>The Home Depot<br>SQL, Python, Distributed Systems, Version Control | Remote (US) | $90K–$160K | 13d | [Details & Match](https://jobs.codemind.site/jobs/senior-data-engineer-remote-the-home-depot-6b0e19cf9116455cddc639cc?utm_source=github-new-grad)<br>[Apply Directly](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/GEORGIA---VIRTUAL---GA01/Senior-Data-Engineer--Remote-_Req200364) |
+| **GTM Data Analytics Engineer**<br>Together AI<br>SQL, dbt, Python, Snowflake | San Francisco, CA · Hybrid | $120K–$150K | 13d | [Details & Match](https://jobs.codemind.site/jobs/gtm-data-analytics-engineer-together-ai-6b0d3f7fb5e9b00c4e95fa8f?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/togetherai/jobs/5309022007) |
 
 [← Previous](new-grad-3.md) · Page 4 of 4
 
-**[Browse All 6,352 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,361 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 
