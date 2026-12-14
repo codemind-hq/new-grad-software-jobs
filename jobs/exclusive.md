@@ -4,13 +4,13 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-new-grad) shows the employer and the link to apply.
 
-1 jobs from the last 14 days, newest first. Updated 2026-12-14 00:00 UTC.
+1 jobs from the last 14 days, newest first. Updated 2026-12-14 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Junior ServiceNow Developer**<br>ServiceNow, JavaScript, REST, API | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/junior-servicenow-developer-6b16a1dcd0a35c3911e08070?utm_source=github-new-grad) |
 
-**[Browse All 6,361 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,351 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 
