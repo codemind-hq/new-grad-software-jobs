@@ -4,14 +4,16 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-new-grad) shows the employer and the link to apply.
 
-2 jobs from the last 14 days, newest first. Updated 2026-12-15 12:00 UTC.
+4 jobs from the last 14 days, newest first. Updated 2026-12-16 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Java Software Engineer (Junior Level)**<br>Java, REST, SOA, JavaScript | Remote (US) | $60K–$65K | today | [View Job](https://jobs.codemind.site/jobs/java-software-engineer-junior-level-6b21c2d1e46d633211b39c4d?utm_source=github-new-grad) |
+| **Junior Software Engineer** | Remote (US) | — | today | [View Job](https://jobs.codemind.site/jobs/junior-software-engineer-6b219a4523132084604c1744?utm_source=github-new-grad) |
 | **Associate Software Engineer Intern**<br>API, OOP, Java, C# | Remote (US) | — | today | [View Job](https://jobs.codemind.site/jobs/associate-software-engineer-intern-6b211d5b74ff19b642671603?utm_source=github-new-grad) |
-| **Quant Developer (Early Career)**<br>Python, SQL | Remote (US) | $120K–$150K | 4d | [View Job](https://jobs.codemind.site/jobs/quant-developer-early-career-6b1bd3c81cdec84d007c8bb0?utm_source=github-new-grad) |
+| **Quant Developer (Early Career)**<br>Python, SQL | Remote (US) | $120K–$150K | 5d | [View Job](https://jobs.codemind.site/jobs/quant-developer-early-career-6b1bd3c81cdec84d007c8bb0?utm_source=github-new-grad) |
 
-**[Browse All 6,404 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,399 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 
