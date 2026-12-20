@@ -6,12 +6,12 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 
 | Jobs | |
 |:--|--:|
-| [US Entry-Level software jobs on CodeMind](https://jobs.codemind.site/new-grad?utm_source=github-new-grad) | **6,361** |
-| Jobs in this repo | **455** |
+| [US Entry-Level software jobs on CodeMind](https://jobs.codemind.site/new-grad?utm_source=github-new-grad) | **6,143** |
+| Jobs in this repo | **441** |
 
-42 remote · 130 hybrid · 283 on-site · 8 Exclusive · 69% state a salary · Updated 2026-12-20 00:00 UTC
+41 remote · 129 hybrid · 271 on-site · 8 Exclusive · 69% state a salary · Updated 2026-12-20 12:00 UTC
 
-**[Browse All 6,361 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,143 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ⭐ **Star this repo** to keep it one click away in your GitHub stars: new jobs land twice a day, each with its skills, its salary when stated, and a link to apply on the employer's own site.
 
@@ -19,18 +19,18 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 
 ## Browse
 
-**Work type:** [Remote](jobs/remote.md) 42 · [Hybrid](jobs/hybrid.md) 130 · [On-site](jobs/onsite.md) 283  
-**Type:** [New grad & entry level](jobs/new-grad.md) 283 · [Internships](jobs/internships.md) 172  
+**Work type:** [Remote](jobs/remote.md) 41 · [Hybrid](jobs/hybrid.md) 129 · [On-site](jobs/onsite.md) 271  
+**Type:** [New grad & entry level](jobs/new-grad.md) 275 · [Internships](jobs/internships.md) 166  
 **Exclusive:** [Exclusive Jobs](jobs/exclusive.md) 8
 
 | Field | Jobs | Field | Jobs |
 |:--|--:|:--|--:|
 | [Backend](jobs/backend.md) | 47 | [Full Stack](jobs/fullstack.md) | 57 |
 | [Frontend](jobs/frontend.md) | 14 | [Mobile](jobs/mobile.md) | 6 |
-| [Data Engineering](jobs/data.md) | 39 | [ML / AI](jobs/ml-ai.md) | 79 |
-| [DevOps / SRE](jobs/devops.md) | 43 | [Security](jobs/security.md) | 22 |
-| [QA / Test](jobs/qa.md) | 30 | [Embedded](jobs/embedded.md) | 44 |
-| [Software Engineer](jobs/software.md) | 74 |  |  |
+| [Data Engineering](jobs/data.md) | 38 | [ML / AI](jobs/ml-ai.md) | 77 |
+| [DevOps / SRE](jobs/devops.md) | 41 | [Security](jobs/security.md) | 22 |
+| [QA / Test](jobs/qa.md) | 26 | [Embedded](jobs/embedded.md) | 42 |
+| [Software Engineer](jobs/software.md) | 71 |  |  |
 
 ## Related Job Boards
 
@@ -47,7 +47,6 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 | **EPMS Systems Engineer I**<br>Albireo Energy<br>Windows Server, Hyper-V, Solarwinds, VLAN | Edison, NJ +1 · Hybrid | $38–$43/hr | 1d | [Details & Match](https://jobs.codemind.site/jobs/epms-systems-engineer-i-albireo-energy-6b25a9354c69666ed38154c6?utm_source=github-new-grad)<br>[Apply Directly](https://apply.workable.com/albireo-energy/j/F2A213A3E4) |
 | **Software Dev Engineer - II, AZA**<br>Amazon<br>C#, C++, Java, Perl | Bellevue, WA · On-site | $144K–$194K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-dev-engineer-ii-aza-amazon-6b25a8494c69666ed38142ed?utm_source=github-new-grad)<br>[Apply Directly](https://account.amazon.jobs/jobs/10633736/apply) |
 | **Software Engineer I, Product Engineering - Discovery &amp; Recommendations**<br>Twitch<br>Go, Java, Python, React | San Francisco, CA · On-site | $127K–$185K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-i-product-engineering-discovery-recommendations-twitch-6b25b30a4c69666ed381b233?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/twitch/jobs/8993679002) |
-| **Test Automation Engineer I**<br>Labcorp<br>Test Automation, CI/CD | Remote (US) | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/test-automation-engineer-i-labcorp-6b25a64c4c69666ed3812e3f?utm_source=github-new-grad)<br>[Apply Directly](https://labcorp.wd1.myworkdayjobs.com/External/job/Remote_United-States/Test-Automation-Engineer-I_2642828) |
 | **Jr. Software Development Engineer - Portland, OR, Jr. Developer Program**<br>Amazon<br>Summer 2027<br>Java, Python, C++, OOP | Portland, OR · On-site | $186K | 1d | [Details & Match](https://jobs.codemind.site/jobs/jr-software-development-engineer-portland-or-jr-developer-program-amazon-6b259ff54c69666ed380b19a?utm_source=github-new-grad)<br>[Apply Directly](https://account.amazon.jobs/jobs/10633691/apply) |
 | **Jr. Software Development Engineer - San Diego, CA, Jr. Developer Program**<br>Amazon<br>Summer 2027<br>Java, Python, C++, OOP | San Diego, CA · On-site | $186K | 1d | [Details & Match](https://jobs.codemind.site/jobs/jr-software-development-engineer-san-diego-ca-jr-developer-program-amazon-6b259ff44c69666ed380b182?utm_source=github-new-grad)<br>[Apply Directly](https://account.amazon.jobs/jobs/10633694/apply) |
 | **Technical Enablement Engineer**<br>Hpe<br>Python, PowerShell, JavaScript, Bash | Greenwood Village, CO · Hybrid | $78K–$148K | 1d | [Details & Match](https://jobs.codemind.site/jobs/technical-enablement-engineer-hpe-6b259ed54c69666ed3809bba?utm_source=github-new-grad)<br>[Apply Directly](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Greenwood-Village-Colorado-United-States-of-America/Technical-Enablement-Engineer_1218506-1) |
@@ -56,28 +55,29 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 | **Junior Software Engineer**<br>Britebound<br>React, TypeScript, Node.js, Express.js | Boston, MA · Hybrid | $77K–$94K | 1d | [Details & Match](https://jobs.codemind.site/jobs/junior-software-engineer-britebound-6b25916c79b3dff9828256c7?utm_source=github-new-grad)<br>[Apply Directly](https://recruiting.ultipro.com/MAS1013MHE/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627) |
 | **AI Technologist - Data Engineer**<br>Lumen<br>Microsoft Fabric, Python, SQL, LLM | Remote (US) | $80K–$109K | 1d | [Details & Match](https://jobs.codemind.site/jobs/ai-technologist-data-engineer-lumen-6b25992479b3dff98282c48e?utm_source=github-new-grad)<br>[Apply Directly](https://careers.lumen.com/careers/job/1133917495055) |
 | **Software Engineer 1 (DM)**<br>Avid Technology Professionals<br>PySpark, Python, Java, Scala | Linthicum Heights, MD · On-site | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-1-dm-avid-technology-professionals-6b257c2f8b13e76f3bff6044?utm_source=github-new-grad)<br>[Apply Directly](https://atp.catsone.com/careers/4021/jobs/16882796/apply) |
-| **Web Developer 1**<br>Avid Technology Professionals<br>PHP, Linux, API, Authentication | Annapolis Junction, MD · On-site | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/web-developer-1-avid-technology-professionals-6b257c2f8b13e76f3bff6031?utm_source=github-new-grad)<br>[Apply Directly](https://atp.catsone.com/careers/4021/jobs/16882788/apply) |
-| **Dev Ops Engineer 1**<br>Avid Technology Professionals<br>WAN, Cisco, Linux, RHEL | Annapolis Junction, MD · On-site | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/dev-ops-engineer-1-avid-technology-professionals-6b2574268b13e76f3bfee372?utm_source=github-new-grad)<br>[Apply Directly](https://atp.catsone.com/careers/4021/jobs/16882765/apply) |
-| **Software Engineer 1 - (Python, Angular, React)**<br>Akina<br>Python, Angular, React | Annapolis Junction, MD · On-site | $183K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-1-python-angular-react-akina-inc-6b2577728b13e76f3bff18a0?utm_source=github-new-grad)<br>[Apply Directly](https://akina.catsone.com/careers/99975/jobs/16842146/apply) |
-| **Accelerator Software Engineer, Diagnostics and Debug**<br>Etched<br>Firmware, Embedded Software, I2C, PCIe | San Jose, CA · On-site | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/accelerator-software-engineer-diagnostics-and-debug-etched-6b251983e56c209d92b0c565?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.ashbyhq.com/Etched/b03b607d-88ef-4871-8496-98cfee9cef4b/application) |
-| **Software Engineer – EHRA**<br>North Carolina Department of Public Safety<br>OOP, Design Patterns, Git, GitHub | Wake County, NC · Hybrid | $71K–$106K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ehra-north-carolina-department-of-public-safety-6b24d0ece16b219e97ee6186?utm_source=github-new-grad)<br>[Apply Directly](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Software-Engineer---EHRA_JR-130387) |
-| **Assoc Engineer \[NTD\]**<br>Nintendo<br>C, C++, C# | Redmond, WA · On-site | $108K–$174K | 1d | [Details & Match](https://jobs.codemind.site/jobs/assoc-engineer-ntd-nintendo-6b25b72a4c69666ed381e745?utm_source=github-new-grad)<br>[Apply Directly](https://careers.nintendo.com/?gh_jid=4557423009) |
-| **Junior Calculations Software Engineer**<br>Assetmark<br>Java, SQL, Git, Unit Testing | Austin, TX · On-site | $100K–$110K | 1d | [Details & Match](https://jobs.codemind.site/jobs/junior-calculations-software-engineer-assetmark-6b25b5034c69666ed381c55c?utm_source=github-new-grad)<br>[Apply Directly](https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115) |
-| **Software Developer 1**<br>Stanford University<br>Python, React, Node.js, AWS | Stanford, CA · Hybrid | $118K–$136K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-developer-1-stanford-university-6b25aca44c69666ed381741c?utm_source=github-new-grad)<br>[Apply Directly](https://fa-exuf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Stanford/job/202187) |
-| **Software Engineer I, Product Engineering - Discovery &amp; Recommendations**<br>Amazon<br>Go, Java, Python, React | San Francisco, CA · On-site | $127K–$185K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-i-product-engineering-discovery-recommendations-amazon-6b25a8494c69666ed38142e1?utm_source=github-new-grad)<br>[Apply Directly](https://account.amazon.jobs/jobs/10633738/apply) |
-| **Vehicle Control and Upfit Engineer**<br>Dtna<br>ISO 26262, Cybersecurity | Portland +1 · Hybrid | $78K–$100K | 1d | [Details & Match](https://jobs.codemind.site/jobs/vehicle-control-and-upfit-engineer-dtna-6b25a6174c69666ed3812add?utm_source=github-new-grad)<br>[Apply Directly](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Portland-OR-US/Vehicle-Control-and-Upfit-Engineer_DT-21066-2) |
-| **Jr. Software Development Engineer - Detroit, MI, Jr. Developer Program**<br>Amazon<br>Summer 2027<br>Java, Python, C++, OOP | Detroit, MI · On-site | $186K | 1d | [Details & Match](https://jobs.codemind.site/jobs/jr-software-development-engineer-detroit-mi-jr-developer-program-amazon-6b259ff54c69666ed380b18e?utm_source=github-new-grad)<br>[Apply Directly](https://account.amazon.jobs/jobs/10633686/apply) |
-| **Junior Full Stack Developer / BSA - CHEC**<br>Dtna<br>React, .NET, Azure, GitHub | Fort Mill · Hybrid | $95K–$121K | 1d | [Details & Match](https://jobs.codemind.site/jobs/junior-full-stack-developer-bsa-chec-dtna-6b2596f779b3dff982829c02?utm_source=github-new-grad)<br>[Apply Directly](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129) |
-| **Software Engineer, Account Authentication**<br>Roblox<br>Rust, C++, Lua, C# | San Mateo, CA · Hybrid | $153K–$201K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-account-authentication-roblox-6b25913579b3dff98282520f?utm_source=github-new-grad)<br>[Apply Directly](https://careers.roblox.com/jobs/8469704?gh_jid=8469704) |
-| **Device Engineer I**<br>Alarm.com<br>Python, Git, Linux, OOP | Tysons, VA · Hybrid | $80K–$100K | 1d | [Details & Match](https://jobs.codemind.site/jobs/device-engineer-i-alarm-com-6b258a3c8b13e76f3b00011c?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/alarmcom/jobs/8967389002) |
+| **Web Developer 1**<br>Avid Technology Professionals<br>PHP, Linux, API, Authentication | Annapolis Junction, MD · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/web-developer-1-avid-technology-professionals-6b257c2f8b13e76f3bff6031?utm_source=github-new-grad)<br>[Apply Directly](https://atp.catsone.com/careers/4021/jobs/16882788/apply) |
+| **Dev Ops Engineer 1**<br>Avid Technology Professionals<br>WAN, Cisco, Linux, RHEL | Annapolis Junction, MD · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/dev-ops-engineer-1-avid-technology-professionals-6b2574268b13e76f3bfee372?utm_source=github-new-grad)<br>[Apply Directly](https://atp.catsone.com/careers/4021/jobs/16882765/apply) |
+| **Software Engineer 1 - (Python, Angular, React)**<br>Akina<br>Python, Angular, React | Annapolis Junction, MD · On-site | $183K | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-1-python-angular-react-akina-inc-6b2577728b13e76f3bff18a0?utm_source=github-new-grad)<br>[Apply Directly](https://akina.catsone.com/careers/99975/jobs/16842146/apply) |
+| **Accelerator Software Engineer, Diagnostics and Debug**<br>Etched<br>Firmware, Embedded Software, I2C, PCIe | San Jose, CA · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/accelerator-software-engineer-diagnostics-and-debug-etched-6b251983e56c209d92b0c565?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.ashbyhq.com/Etched/b03b607d-88ef-4871-8496-98cfee9cef4b/application) |
+| **Software Engineer – EHRA**<br>North Carolina Department of Public Safety<br>OOP, Design Patterns, Git, GitHub | Wake County, NC · Hybrid | $71K–$106K | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ehra-north-carolina-department-of-public-safety-6b24d0ece16b219e97ee6186?utm_source=github-new-grad)<br>[Apply Directly](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Software-Engineer---EHRA_JR-130387) |
+| **Device Engineer I**<br>Alarm.com<br>Python, Git, Linux, OOP | Tysons, VA · Hybrid | $80K–$100K | 2d | [Details & Match](https://jobs.codemind.site/jobs/device-engineer-i-alarm-com-6b258a3c8b13e76f3b00011c?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/alarmcom/jobs/8967389002) |
+| **Software Engineer, Account Authentication**<br>Roblox<br>Rust, C++, Lua, C# | San Mateo, CA · Hybrid | $153K–$201K | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-account-authentication-roblox-6b25913579b3dff98282520f?utm_source=github-new-grad)<br>[Apply Directly](https://careers.roblox.com/jobs/8469704?gh_jid=8469704) |
+| **Software Developer 1**<br>Stanford University<br>Python, React, Node.js, AWS | Stanford, CA · Hybrid | $118K–$136K | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-developer-1-stanford-university-6b25aca44c69666ed381741c?utm_source=github-new-grad)<br>[Apply Directly](https://fa-exuf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Stanford/job/202187) |
+| **Assoc Engineer \[NTD\]**<br>Nintendo<br>C, C++, C# | Redmond, WA · On-site | $108K–$174K | 2d | [Details & Match](https://jobs.codemind.site/jobs/assoc-engineer-ntd-nintendo-6b25b72a4c69666ed381e745?utm_source=github-new-grad)<br>[Apply Directly](https://careers.nintendo.com/?gh_jid=4557423009) |
+| **Junior Calculations Software Engineer**<br>Assetmark<br>Java, SQL, Git, Unit Testing | Austin, TX · On-site | $100K–$110K | 2d | [Details & Match](https://jobs.codemind.site/jobs/junior-calculations-software-engineer-assetmark-6b25b5034c69666ed381c55c?utm_source=github-new-grad)<br>[Apply Directly](https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115) |
+| **Software Engineer I, Product Engineering - Discovery &amp; Recommendations**<br>Amazon<br>Go, Java, Python, React | San Francisco, CA · On-site | $127K–$185K | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-i-product-engineering-discovery-recommendations-amazon-6b25a8494c69666ed38142e1?utm_source=github-new-grad)<br>[Apply Directly](https://account.amazon.jobs/jobs/10633738/apply) |
+| **Vehicle Control and Upfit Engineer**<br>Dtna<br>ISO 26262, Cybersecurity | Portland +1 · Hybrid | $78K–$100K | 2d | [Details & Match](https://jobs.codemind.site/jobs/vehicle-control-and-upfit-engineer-dtna-6b25a6174c69666ed3812add?utm_source=github-new-grad)<br>[Apply Directly](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Portland-OR-US/Vehicle-Control-and-Upfit-Engineer_DT-21066-2) |
+| **Jr. Software Development Engineer - Detroit, MI, Jr. Developer Program**<br>Amazon<br>Summer 2027<br>Java, Python, C++, OOP | Detroit, MI · On-site | $186K | 2d | [Details & Match](https://jobs.codemind.site/jobs/jr-software-development-engineer-detroit-mi-jr-developer-program-amazon-6b259ff54c69666ed380b18e?utm_source=github-new-grad)<br>[Apply Directly](https://account.amazon.jobs/jobs/10633686/apply) |
+| **Junior Full Stack Developer / BSA - CHEC**<br>Dtna<br>React, .NET, Azure, GitHub | Fort Mill · Hybrid | $95K–$121K | 2d | [Details & Match](https://jobs.codemind.site/jobs/junior-full-stack-developer-bsa-chec-dtna-6b2596f779b3dff982829c02?utm_source=github-new-grad)<br>[Apply Directly](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129) |
+| **i SERIES SOFTWARE ENGINEER**<br>Von Maur<br>SQL, XML, JSON, REST | Davenport, IA · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/i-series-software-engineer-von-maur-6b26722316dcf7dd0aca717a?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/vonmaur/CANDIDATEPORTALVONMAUR/jobs/42660/apply) |
 
-The 30 newest of 283: [all new grad & entry level →](jobs/new-grad.md)
+The 30 newest of 275: [all new grad & entry level →](jobs/new-grad.md)
 
 ## Internships
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Software Engineering Intern (PhD)**<br>Uber Carshare<br>Python, Go, Java, C | San Francisco, CA +2 · On-site | $72/hr | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineering-intern-phd-uber-carshare-6b25d9e716dcf7dd0ac36cc4?utm_source=github-new-grad)<br>[Apply Directly](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243) |
+| **Software Engineering Intern (PhD)**<br>Uber Carshare<br>Python, Go, Java, C | San Francisco, CA +2 · On-site | $72/hr | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineering-intern-phd-uber-carshare-6b25d9e716dcf7dd0ac36cc4?utm_source=github-new-grad)<br>[Apply Directly](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243) |
 | **UI Engineer Intern**<br>Forward<br>Summer 2027<br>JavaScript, TypeScript, CSS, HTML | Santa Clara, CA · On-site | $40/hr | 1d | [Details & Match](https://jobs.codemind.site/jobs/ui-engineer-intern-forward-6b25cea016dcf7dd0ac2df18?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) |
 | **Software Automation Test Intern**<br>Element Biosciences<br>Python, Java, JavaScript, Postman | San Diego, CA · On-site | $25–$40/hr | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-automation-test-intern-element-biosciences-6b25b6584c69666ed381d8ff?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293645004) |
 | **Front-End Software Engineering Intern (Summer 27')**<br>Evolv Technologies<br>Summer 2027<br>React, TypeScript, Jira, Confluence | Waltham, MA · Hybrid | $20–$27/hr | 1d | [Details & Match](https://jobs.codemind.site/jobs/front-end-software-engineering-intern-summer-27-evolv-technologies-inc-6b25aeab4c69666ed381897e?utm_source=github-new-grad)<br>[Apply Directly](https://apply.workable.com/evolv-technology/j/164E81E772) |
@@ -88,12 +88,12 @@ The 30 newest of 283: [all new grad & entry level →](jobs/new-grad.md)
 | **Early Career Intern - Engineering**<br>Invesco<br>Python, TypeScript, JavaScript, Git | Atlanta, GA · Hybrid | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/early-career-intern-engineering-invesco-6b26aa9516dcf7dd0acd1096?utm_source=github-new-grad)<br>[Apply Directly](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1) |
 | **Cyber Engineering Intern - Summer**<br>CACI<br>Summer 2027<br>Data Analytics, Python, C, C++ | Aberdeen, MD · On-site | $44K–$88K | 1d | [Details & Match](https://jobs.codemind.site/jobs/cyber-engineering-intern-summer-caci-6b2556b4e56c209d92b3b0af?utm_source=github-new-grad)<br>[Apply Directly](https://searchcareers.caci.com/careers/job/1443155223519) |
 | **Infrastructure Security Intern**<br>GoFundMe<br>Networking, Linux, Authentication, Python | San Francisco, CA · Hybrid | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/infrastructure-security-intern-gofundme-6b25584ce56c209d92b3c3be?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/gofundme/jobs/8380612) |
-| **Software Engineering Intern**<br>CORSAIR<br>Summer 2027<br>TypeScript, C++, Accessibility | Milpitas, CA · On-site | $30/hr | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineering-intern-corsair-6b24f5f4a69407db2e1f7f81?utm_source=github-new-grad)<br>[Apply Directly](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069) |
-| **Software Engineering Intern: Web Platform**<br>CORSAIR<br>Summer 2027<br>Node.js, TypeScript, GraphQL, JavaScript | Milpitas, CA · On-site | $30/hr | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineering-intern-web-platform-corsair-6b24f5f4a69407db2e1f7f87?utm_source=github-new-grad)<br>[Apply Directly](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067) |
-| **Engineering Intern**<br>Lockheed Martin<br>C, C++, Java, Python | Mount Laurel, NJ · Hybrid | $23–$32/hr | 1d | [Details & Match](https://jobs.codemind.site/jobs/engineering-intern-lockheed-martin-6b24f72ca69407db2e1fa24b?utm_source=github-new-grad)<br>[Apply Directly](https://lockheedmartin.eightfold.ai/careers/job/996478131488) |
-| **Intern I - Software**<br>Drive Medical<br>C#, Java, JavaScript, Visual Studio | Somerset, PA · On-site | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/intern-i-software-drive-medical-6b246b8f539a606fb0281600?utm_source=github-new-grad)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=962959) |
-| **Software Engineer Intern**<br>Proofpoint<br>Node.js, Python, DynamoDB, Kinesis | Sunnyvale, CA · On-site | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-intern-proofpoint-6b25cc6b16dcf7dd0ac2bb1a?utm_source=github-new-grad)<br>[Apply Directly](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1) |
-| **Engineering Intern, Pathfinding (Summer**<br>IKEGPS<br>Summer 2027<br>TypeScript, Node.js, Python, PostgreSQL | Broomfied, CO · Hybrid | $18–$23/hr | 1d | [Details & Match](https://jobs.codemind.site/jobs/engineering-intern-pathfinding-summer-ikegps-inc-6b249102e16b219e97eb805e?utm_source=github-new-grad)<br>[Apply Directly](https://ikegps-inc.gnahiring.com/job/1084616/engineering-intern-pathfinding-summer-2027) |
+| **Software Engineering Intern**<br>CORSAIR<br>Summer 2027<br>TypeScript, C++, Accessibility | Milpitas, CA · On-site | $30/hr | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineering-intern-corsair-6b24f5f4a69407db2e1f7f81?utm_source=github-new-grad)<br>[Apply Directly](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069) |
+| **Software Engineering Intern: Web Platform**<br>CORSAIR<br>Summer 2027<br>Node.js, TypeScript, GraphQL, JavaScript | Milpitas, CA · On-site | $30/hr | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineering-intern-web-platform-corsair-6b24f5f4a69407db2e1f7f87?utm_source=github-new-grad)<br>[Apply Directly](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067) |
+| **Engineering Intern**<br>Lockheed Martin<br>C, C++, Java, Python | Mount Laurel, NJ · Hybrid | $23–$32/hr | 2d | [Details & Match](https://jobs.codemind.site/jobs/engineering-intern-lockheed-martin-6b24f72ca69407db2e1fa24b?utm_source=github-new-grad)<br>[Apply Directly](https://lockheedmartin.eightfold.ai/careers/job/996478131488) |
+| **Intern I - Software**<br>Drive Medical<br>C#, Java, JavaScript, Visual Studio | Somerset, PA · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/intern-i-software-drive-medical-6b246b8f539a606fb0281600?utm_source=github-new-grad)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=962959) |
+| **Software Engineer Intern**<br>Proofpoint<br>Node.js, Python, DynamoDB, Kinesis | Sunnyvale, CA · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-intern-proofpoint-6b25cc6b16dcf7dd0ac2bb1a?utm_source=github-new-grad)<br>[Apply Directly](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1) |
+| **Engineering Intern, Pathfinding (Summer**<br>IKEGPS<br>Summer 2027<br>TypeScript, Node.js, Python, PostgreSQL | Broomfied, CO · Hybrid | $18–$23/hr | 2d | [Details & Match](https://jobs.codemind.site/jobs/engineering-intern-pathfinding-summer-ikegps-inc-6b249102e16b219e97eb805e?utm_source=github-new-grad)<br>[Apply Directly](https://ikegps-inc.gnahiring.com/job/1084616/engineering-intern-pathfinding-summer-2027) |
 | **AI Research Engineering Intern (Summer '27)**<br>Kira<br>Summer 2027<br>LLM, Python, SQL, Statistics | New York, NY · Hybrid | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/ai-research-engineering-intern-summer-27-kira-6b2591ab79b3dff98282647a?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e/application) |
 | **Software Engineer Intern Summer**<br>Investure<br>Summer 2027<br>OOP, C#, SQL Server, React | Charlottesville, VA · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-intern-summer-investure-6b257b698b13e76f3bff56c8?utm_source=github-new-grad)<br>[Apply Directly](https://investure.bamboohr.com/careers/87) |
 | **SSD Firmware Intern**<br>Micron Technology<br>C, C++, Embedded Systems, Git | San Jose, CA · On-site | $43/hr | 2d | [Details & Match](https://jobs.codemind.site/jobs/ssd-firmware-intern-micron-technology-6b25964179b3dff98282904f?utm_source=github-new-grad)<br>[Apply Directly](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703) |
@@ -104,11 +104,11 @@ The 30 newest of 283: [all new grad & entry level →](jobs/new-grad.md)
 | **Bell Labs Applied AI/ML Research Solutions Intern**<br>Nokia<br>Summer 2027<br>Deep Learning, Feature Engineering, Python, PyTorch | US · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/bell-labs-applied-ai-ml-research-solutions-intern-nokia-6b242cf6dc7aa352ca32336e?utm_source=github-new-grad)<br>[Apply Directly](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941) |
 | **Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operational Intelligence)**<br>Roche<br>Summer 2027<br>Python, SQL, pytest, Docker | South San Francisco, CA · On-site | $28–$52/hr | 2d | [Details & Match](https://jobs.codemind.site/jobs/summer-intern-co-op-ai-evaluation-and-test-engineering-operational-intelligence-6b2412fc0abb63569d13a22f?utm_source=github-new-grad)<br>[Apply Directly](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329) |
 | **Full Stack Software Engineer Co-op - Masters (Atlanta, GA)**<br>Ibqbjb<br>C, C++, Python, Java | Atlanta, GA · On-site | $20/hr | 2d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-software-engineer-co-op-masters-atlanta-ga-ibqbjb-6b2432e5dc7aa352ca32941d?utm_source=github-new-grad)<br>[Apply Directly](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306) |
-| **Intern - Systems Engineer (Spring**<br>Itron<br>Spring 2027<br>C#, Java, Python, SQL | SC · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/intern-systems-engineer-spring-itron-6b24aa56e16b219e97ec85ad?utm_source=github-new-grad)<br>[Apply Directly](https://itron.wd5.myworkdayjobs.com/Early_Careers/job/United-States-of-America-South-Carolina-West-Union/Intern---Systems-Engineer--Spring-2027-_JR102789-1) |
-| **DevOps Summer Intern**<br>ITW<br>Summer 2027<br>Python, PowerShell, C#, Git | Remote (US) | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/devops-summer-intern-itw-6b248fd4e16b219e97eb76f0?utm_source=github-new-grad)<br>[Apply Directly](https://itw.wd5.myworkdayjobs.com/External/job/Remote-FL---Job-Posting-Location-Only/DevOps-Summer-Intern-2027_JR11780) |
+| **DevOps Summer Intern**<br>ITW<br>Summer 2027<br>Python, PowerShell, C#, Git | Remote (US) | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/devops-summer-intern-itw-6b248fd4e16b219e97eb76f0?utm_source=github-new-grad)<br>[Apply Directly](https://itw.wd5.myworkdayjobs.com/External/job/Remote-FL---Job-Posting-Location-Only/DevOps-Summer-Intern-2027_JR11780) |
 | **Software Engineer Intern**<br>SPS Commerce<br>Summer 2027<br>Java, Python, JavaScript, React | US · Hybrid | $27/hr | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-intern-sps-commerce-6b247794e16b219e97ea3dd2?utm_source=github-new-grad)<br>[Apply Directly](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621) |
+| **Software Engineer Intern**<br>Handshake<br>Summer 2027<br>React, TypeScript, Rails, Go | San Francisco, CA · Hybrid | $49/hr | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-intern-handshake-6b2339cfdbfdc9984b0f0f40?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application) |
 
-The 30 newest of 172: [all internships →](jobs/internships.md)
+The 30 newest of 166: [all internships →](jobs/internships.md)
 
 ## Exclusive Jobs
 
@@ -119,28 +119,28 @@ Exclusive Jobs are fresh postings from smaller employers' own career sites that 
 | **Backend Developer**<br>HTML, CSS, Bootstrap, Java | Remote (US) | — | 1d | [View Job](https://jobs.codemind.site/jobs/backend-developer-6b255fabe56c209d92b41c18?utm_source=github-new-grad) |
 | **Junior DataOps Engineer**<br>Python, PySpark, SQL, AWS Glue | Remote (US) | — | 2d | [View Job](https://jobs.codemind.site/jobs/junior-dataops-engineer-6b2433bcdc7aa352ca32a127?utm_source=github-new-grad) |
 | **Software Engineer (Early Career)**<br>Python, TypeScript, Go, Rust | Remote (US) | $120K–$150K | 2d | [View Job](https://jobs.codemind.site/jobs/software-engineer-early-career-6b2514f9e56c209d92b091ca?utm_source=github-new-grad) |
-| **Software Engineer - Associate**<br>Java, JavaScript, HTML, SQL | Remote (US) | — | 2d | [View Job](https://jobs.codemind.site/jobs/software-engineer-associate-6b248658e16b219e97eb07c3?utm_source=github-new-grad) |
+| **Software Engineer - Associate**<br>Java, JavaScript, HTML, SQL | Remote (US) | — | 3d | [View Job](https://jobs.codemind.site/jobs/software-engineer-associate-6b248658e16b219e97eb07c3?utm_source=github-new-grad) |
 | **Software Quality Assurance Associate**<br>SDLC, Agile, Scrum, Jira | Remote (US) | $62K–$72K | 3d | [View Job](https://jobs.codemind.site/jobs/software-quality-assurance-associate-6b22ef511aea37071cf8850e?utm_source=github-new-grad) |
 
 ## Hiring statistics
 
-From all 761 new-grad, entry-level and internship software jobs open to people in the US that CodeMind read from 466 employers' own career sites in the last 14 days (this list shows a selection of them). Recounted with every update.
+From all 738 new-grad, entry-level and internship software jobs open to people in the US that CodeMind read from 458 employers' own career sites in the last 14 days (this list shows a selection of them). Recounted with every update.
 
 | Field | Jobs | States a salary | Median salary |
 |:--|--:|--:|--:|
-| Software Engineer | 130 | 72% | $110K |
-| ML / AI | 127 | 65% | $121K |
-| Full Stack | 88 | 55% | $112K |
+| Software Engineer | 126 | 72% | $109K |
+| ML / AI | 123 | 64% | $126K |
+| Full Stack | 87 | 55% | $112K |
 | Backend | 82 | 70% | $108K |
-| Embedded | 79 | 73% | $97K |
-| DevOps / SRE | 71 | 70% | $119K |
-| Data Engineering | 69 | 59% | $106K |
-| QA / Test | 48 | 75% | $91K |
-| Security | 35 | 63% | — |
+| Embedded | 75 | 72% | $97K |
+| DevOps / SRE | 69 | 71% | $123K |
+| Data Engineering | 67 | 60% | $105K |
+| QA / Test | 43 | 77% | $91K |
+| Security | 34 | 65% | — |
 | Frontend | 22 | 77% | — |
 | Mobile | 10 | 90% | — |
 
-**Work type:** 9% remote · 27% hybrid · 64% on-site  
+**Work type:** 9% remote · 27% hybrid · 63% on-site  
 **Type:** 62% new grad & entry level · 38% internships  
 **Visa sponsorship:** 0% state they sponsor · 2% state they do not · the rest do not say  
 **Salary:** 68% of jobs state one; the median stated yearly salary is $112K.

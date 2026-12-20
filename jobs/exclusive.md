@@ -4,20 +4,20 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-new-grad) shows the employer and the link to apply.
 
-8 jobs from the last 14 days, newest first. Updated 2026-12-20 00:00 UTC.
+8 jobs from the last 14 days, newest first. Updated 2026-12-20 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Backend Developer**<br>HTML, CSS, Bootstrap, Java | Remote (US) | — | 1d | [View Job](https://jobs.codemind.site/jobs/backend-developer-6b255fabe56c209d92b41c18?utm_source=github-new-grad) |
 | **Junior DataOps Engineer**<br>Python, PySpark, SQL, AWS Glue | Remote (US) | — | 2d | [View Job](https://jobs.codemind.site/jobs/junior-dataops-engineer-6b2433bcdc7aa352ca32a127?utm_source=github-new-grad) |
 | **Software Engineer (Early Career)**<br>Python, TypeScript, Go, Rust | Remote (US) | $120K–$150K | 2d | [View Job](https://jobs.codemind.site/jobs/software-engineer-early-career-6b2514f9e56c209d92b091ca?utm_source=github-new-grad) |
-| **Software Engineer - Associate**<br>Java, JavaScript, HTML, SQL | Remote (US) | — | 2d | [View Job](https://jobs.codemind.site/jobs/software-engineer-associate-6b248658e16b219e97eb07c3?utm_source=github-new-grad) |
+| **Software Engineer - Associate**<br>Java, JavaScript, HTML, SQL | Remote (US) | — | 3d | [View Job](https://jobs.codemind.site/jobs/software-engineer-associate-6b248658e16b219e97eb07c3?utm_source=github-new-grad) |
 | **Software Quality Assurance Associate**<br>SDLC, Agile, Scrum, Jira | Remote (US) | $62K–$72K | 3d | [View Job](https://jobs.codemind.site/jobs/software-quality-assurance-associate-6b22ef511aea37071cf8850e?utm_source=github-new-grad) |
 | **Java Software Engineer (Junior Level)**<br>Java, REST, SOA, JavaScript | Remote (US) | $60K–$65K | 4d | [View Job](https://jobs.codemind.site/jobs/java-software-engineer-junior-level-6b21c2d1e46d633211b39c4d?utm_source=github-new-grad) |
 | **Junior Software Engineer** | Remote (US) | — | 4d | [View Job](https://jobs.codemind.site/jobs/junior-software-engineer-6b219a4523132084604c1744?utm_source=github-new-grad) |
-| **Associate Software Engineer Intern**<br>API, OOP, Java, C# | Remote (US) | — | 4d | [View Job](https://jobs.codemind.site/jobs/associate-software-engineer-intern-6b211d5b74ff19b642671603?utm_source=github-new-grad) |
+| **Associate Software Engineer Intern**<br>API, OOP, Java, C# | Remote (US) | — | 5d | [View Job](https://jobs.codemind.site/jobs/associate-software-engineer-intern-6b211d5b74ff19b642671603?utm_source=github-new-grad) |
 
-**[Browse All 6,361 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,143 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 

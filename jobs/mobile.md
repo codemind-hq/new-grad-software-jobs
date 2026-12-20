@@ -4,18 +4,18 @@
 
 Mobile jobs open to people in the US: remote, hybrid and on-site.
 
-6 jobs from the last 14 days, newest first. Updated 2026-12-20 00:00 UTC.
+6 jobs from the last 14 days, newest first. Updated 2026-12-20 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Technology, IOS Mobile Engineering - Intern**<br>DICK'S Sporting Goods<br>Summer 2027<br>Swift, OOP, REST, Git | New York, NY · Hybrid | $25–$28/hr | 5d | [Details & Match](https://jobs.codemind.site/jobs/technology-ios-mobile-engineering-intern-dick-s-sporting-goods-6b2107f274ff19b64266526e?utm_source=github-new-grad)<br>[Apply Directly](https://careers.footlocker.com/jobs/75798?lang=en-us) |
-| **Android Engineer, Crypto Core Trading**<br>Robinhood<br>Android, Kotlin, Java, API | Menlo Park, CA · Hybrid | $128K–$150K | 5d | [Details & Match](https://jobs.codemind.site/jobs/android-engineer-crypto-core-trading-robinhood-6b20862274ff19b64261ddc7?utm_source=github-new-grad)<br>[Apply Directly](https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674) |
+| **Android Engineer, Crypto Core Trading**<br>Robinhood<br>Android, Kotlin, Java, API | Menlo Park, CA · Hybrid | $128K–$150K | 6d | [Details & Match](https://jobs.codemind.site/jobs/android-engineer-crypto-core-trading-robinhood-6b20862274ff19b64261ddc7?utm_source=github-new-grad)<br>[Apply Directly](https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674) |
 | **Android Application Mobile Developer**<br>Adidev Technologies<br>MVC, MVVM, Java, Kotlin | Sunnyvale, CA · On-site | $30/hr | 9d | [Details & Match](https://jobs.codemind.site/jobs/android-application-mobile-developer-adidev-technologies-inc-6b1b366b1cdec84d0077cf81?utm_source=github-new-grad)<br>[Apply Directly](https://adidevtechnologies.hire.trakstar.com/jobs/fk0z4rm) |
 | **Software Engineer - Android**<br>PayPal<br>Android, Kotlin, REST, OOP | New York, NY +1 · Hybrid | $117K–$173K | 12d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-android-paypal-6b172686298faf01d3c3a48f?utm_source=github-new-grad)<br>[Apply Directly](https://paypal.eightfold.ai/careers/job/274923558935) |
 | **Junior Mobile App Developer (Smart Assist 1–4 years)**<br>ADDMORE Outsourcing<br>React Native, Flutter, Swift, Kotlin | Remote (US) | — | 12d | [Details & Match](https://jobs.codemind.site/jobs/junior-mobile-app-developer-smart-assist-1-4-years-addmore-outsourcing-inc-6b16b1af298faf01d3bf892e?utm_source=github-new-grad)<br>[Apply Directly](https://www.careers-page.com/addmore-services/job/W39YR6Y6) |
-| **Software Engineer - Android**<br>PayPal<br>Android, Kotlin, Java, GraphQL | Austin, TX +1 · Hybrid | $106K–$173K | 12d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-android-paypal-6b172687298faf01d3c3a4b5?utm_source=github-new-grad)<br>[Apply Directly](https://paypal.eightfold.ai/careers/job/274923558974) |
+| **Software Engineer - Android**<br>PayPal<br>Android, Kotlin, Java, GraphQL | Austin, TX +1 · Hybrid | $106K–$173K | 13d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-android-paypal-6b172687298faf01d3c3a4b5?utm_source=github-new-grad)<br>[Apply Directly](https://paypal.eightfold.ai/careers/job/274923558974) |
 
-**[Browse All 6,361 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,143 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 
