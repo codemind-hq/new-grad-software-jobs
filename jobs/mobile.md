@@ -4,15 +4,14 @@
 
 Mobile jobs open to people in the US: remote, hybrid and on-site.
 
-3 jobs from the last 14 days, newest first. Updated 2026-12-24 12:00 UTC.
+2 jobs from the last 14 days, newest first. Updated 2026-12-25 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Technology, IOS Mobile Engineering - Intern**<br>DICK'S Sporting Goods<br>Summer 2027<br>Swift, OOP, REST, Git | New York, NY · Hybrid | $25–$28/hr | 9d | [Details & Match](https://jobs.codemind.site/jobs/technology-ios-mobile-engineering-intern-dick-s-sporting-goods-6b2107f274ff19b64266526e?utm_source=github-new-grad)<br>[Apply Directly](https://careers.footlocker.com/jobs/75798?lang=en-us) |
+| **Technology, IOS Mobile Engineering - Intern**<br>DICK'S Sporting Goods<br>Summer 2027<br>Swift, OOP, REST, Git | New York, NY · Hybrid | $25–$28/hr | 10d | [Details & Match](https://jobs.codemind.site/jobs/technology-ios-mobile-engineering-intern-dick-s-sporting-goods-6b2107f274ff19b64266526e?utm_source=github-new-grad)<br>[Apply Directly](https://careers.footlocker.com/jobs/75798?lang=en-us) |
 | **Android Engineer, Crypto Core Trading**<br>Robinhood<br>Android, Kotlin, Java, API | Menlo Park, CA · Hybrid | $128K–$150K | 10d | [Details & Match](https://jobs.codemind.site/jobs/android-engineer-crypto-core-trading-robinhood-6b20862274ff19b64261ddc7?utm_source=github-new-grad)<br>[Apply Directly](https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674) |
-| **Android Application Mobile Developer**<br>Adidev Technologies<br>MVC, MVVM, Java, Kotlin | Sunnyvale, CA · On-site | $30/hr | 13d | [Details & Match](https://jobs.codemind.site/jobs/android-application-mobile-developer-adidev-technologies-inc-6b1b366b1cdec84d0077cf81?utm_source=github-new-grad)<br>[Apply Directly](https://adidevtechnologies.hire.trakstar.com/jobs/fk0z4rm) |
 
-**[Browse All 6,287 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,193 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 

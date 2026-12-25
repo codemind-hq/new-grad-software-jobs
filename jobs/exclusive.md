@@ -4,14 +4,13 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-new-grad) shows the employer and the link to apply.
 
-2 jobs from the last 14 days, newest first. Updated 2026-12-24 12:00 UTC.
+1 jobs from the last 14 days, newest first. Updated 2026-12-25 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Full Stack Developer**<br>HTML, CSS, JavaScript, React | Remote (US) | — | today | [View Job](https://jobs.codemind.site/jobs/full-stack-developer-6b2c578e3502d26fb139b43b?utm_source=github-new-grad) |
-| **Software Engineer (Early Career)**<br>Python, TypeScript, Go, Rust | Remote (US) | $120K–$150K | 6d | [View Job](https://jobs.codemind.site/jobs/software-engineer-early-career-6b2514f9e56c209d92b091ca?utm_source=github-new-grad) |
+| **Full Stack Developer**<br>HTML, CSS, JavaScript, React | Remote (US) | — | 1d | [View Job](https://jobs.codemind.site/jobs/full-stack-developer-6b2c578e3502d26fb139b43b?utm_source=github-new-grad) |
 
-**[Browse All 6,287 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,193 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 
