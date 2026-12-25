@@ -4,13 +4,15 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-new-grad) shows the employer and the link to apply.
 
-1 jobs from the last 14 days, newest first. Updated 2026-12-25 00:00 UTC.
+3 jobs from the last 14 days, newest first. Updated 2026-12-25 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Junior Software QA Tester - Contingent**<br>Python, Java, Test Automation, Agile | Remote (US) | $80K–$110K | 1d | [View Job](https://jobs.codemind.site/jobs/junior-software-qa-tester-contingent-6b2dbf899856b73336f9ce0d?utm_source=github-new-grad) |
 | **Full Stack Developer**<br>HTML, CSS, JavaScript, React | Remote (US) | — | 1d | [View Job](https://jobs.codemind.site/jobs/full-stack-developer-6b2c578e3502d26fb139b43b?utm_source=github-new-grad) |
+| **Software Engineer Intern**<br>TypeScript, React, Node.js, JavaScript | Remote (US) | — | 2d | [View Job](https://jobs.codemind.site/jobs/software-engineer-intern-6b2e4c84d51e98e30e5d6537?utm_source=github-new-grad) |
 
-**[Browse All 6,193 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,157 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 
