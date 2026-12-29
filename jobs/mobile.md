@@ -4,13 +4,9 @@
 
 Mobile jobs open to people in the US: remote, hybrid and on-site.
 
-1 jobs from the last 14 days, newest first. Updated 2026-12-28 12:00 UTC.
+_No jobs this week._
 
-| Job | Location | Salary | Posted | Links |
-|:--|:--|:--|:--:|:--|
-| **Technology, IOS Mobile Engineering - Intern**<br>DICK'S Sporting Goods<br>Summer 2027<br>Swift, OOP, REST, Git | New York, NY · Hybrid | $25–$28/hr | 13d | [Details & Match](https://jobs.codemind.site/jobs/technology-ios-mobile-engineering-intern-dick-s-sporting-goods-6b2107f274ff19b64266526e?utm_source=github-new-grad)<br>[Apply Directly](https://careers.footlocker.com/jobs/75798?lang=en-us) |
-
-**[Browse All 6,343 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,250 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 

@@ -4,21 +4,17 @@
 
 Hybrid jobs in the US, newest first.
 
-107 jobs from the last 14 days, newest first. Updated 2026-12-28 12:00 UTC.
+103 jobs from the last 14 days, newest first. Updated 2026-12-29 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Intern, AI Software Engineering (June-August**<br>Rockwellautomation<br>TDD, Test Automation, Angular, Node.js | Mayfield Heights, OH · Hybrid | $20–$32/hr | 13d | [Details & Match](https://jobs.codemind.site/jobs/intern-ai-software-engineering-june-august-rockwellautomation-6b220c581d9402a03042d60d?utm_source=github-new-grad)<br>[Apply Directly](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Intern--AI-Software-Engineering--June-August-2027-_R26-6980-1) |
+| **Software Engineer I, Backend (Orders &amp; Payments)**<br>CarParts.com<br>SQL, REST, Git, PHP | Long Beach, CA · Hybrid | $127K–$150K | 13d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-i-backend-orders-payments-carparts-com-6b20f0ed74ff19b642657af0?utm_source=github-new-grad)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ad933d4d-2649-4054-8cc2-d704d60ff765&jobId=523430) |
+| **Summer 2027 Software Engineering Intern**<br>Infleqtion<br>Summer 2027<br>Python, Git, Test Automation | Boulder, CO +1 · Hybrid | — | 13d | [Details & Match](https://jobs.codemind.site/jobs/summer-2027-software-engineering-intern-infleqtion-6b20e21974ff19b642650994?utm_source=github-new-grad)<br>[Apply Directly](https://apply.workable.com/coldquanta/j/C9C9A6A200) |
 | **Applications Programmer Level I**<br>Koniag Government Services<br>Java, C#, .NET, Python | Arlington, VA · Hybrid | $100K–$116K | 13d | [Details & Match](https://jobs.codemind.site/jobs/applications-programmer-level-i-koniag-government-services-6b21d6ce1d9402a030406f55?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17315/apply) |
-| **Sensor Modeling and Simulation Engineer Grad Intern**<br>Aero<br>Python, C++, MATLAB, Unreal Engine | Chantilly, VA · Hybrid | $45–$48/hr | 13d | [Details & Match](https://jobs.codemind.site/jobs/sensor-modeling-and-simulation-engineer-grad-intern-aero-6b216ffa23132084604a9770?utm_source=github-new-grad)<br>[Apply Directly](https://aero.wd5.myworkdayjobs.com/External/job/Chantilly-VA/XMLNAME-2027-Sensor-Modeling-and-Simulation-Engineer-Grad-Intern_R017482) |
-| **Storage Systems/Software Engineer**<br>Hpe<br>Design and enhance systems software, including operating systems, networking, utilities, and databases. | Andover, MA · Hybrid | $126K–$238K | 13d | [Details & Match](https://jobs.codemind.site/jobs/storage-systems-software-engineer-hpe-6b2194e423132084604becc9?utm_source=github-new-grad)<br>[Apply Directly](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220195-1) |
-| **Technology, IOS Mobile Engineering - Intern**<br>DICK'S Sporting Goods<br>Summer 2027<br>Swift, OOP, REST, Git | New York, NY · Hybrid | $25–$28/hr | 13d | [Details & Match](https://jobs.codemind.site/jobs/technology-ios-mobile-engineering-intern-dick-s-sporting-goods-6b2107f274ff19b64266526e?utm_source=github-new-grad)<br>[Apply Directly](https://careers.footlocker.com/jobs/75798?lang=en-us) |
-| **Intern, eCommerce Engineering**<br>Sephora<br>Summer 2027<br>Python, Java, Go, JavaScript | San Francisco, CA · Hybrid | $30/hr | 13d | [Details & Match](https://jobs.codemind.site/jobs/intern-ecommerce-engineering-sephora-6b207ead74ff19b6426176b9?utm_source=github-new-grad)<br>[Apply Directly](https://join.sephora.com/careers/job/790319041325) |
-| **Analytics Engineer - Associate**<br>iCapital<br>Snowflake, SQL, Python, pandas | Salt Lake City, UT · Hybrid | $75K–$95K | 13d | [Details & Match](https://jobs.codemind.site/jobs/analytics-engineer-associate-icapital-6b20334274ff19b6425e769f?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8983728002) |
 
 [← Previous](hybrid.md) · Page 2 of 2
 
-**[Browse All 6,343 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,250 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 
