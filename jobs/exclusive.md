@@ -4,16 +4,15 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-new-grad) shows the employer and the link to apply.
 
-4 jobs from the last 14 days, newest first. Updated 2026-12-29 12:00 UTC.
+3 jobs from the last 14 days, newest first. Updated 2026-12-30 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Workday Integration Engineer (Remote) 936-1**<br>Workday | Remote (US) | $83/hr | today | [View Job](https://jobs.codemind.site/jobs/workday-integration-engineer-remote-936-1-6b332b93901182e74c8eff7c?utm_source=github-new-grad) |
-| **Software Development Intern**<br>WordPress, PHP, Git, GitHub | Remote (US) | — | today | [View Job](https://jobs.codemind.site/jobs/software-development-intern-6b32a7324079533ac5c2831b?utm_source=github-new-grad) |
-| **Full Stack Developer**<br>HTML, CSS, JavaScript, React | Remote (US) | — | 5d | [View Job](https://jobs.codemind.site/jobs/full-stack-developer-6b2c578e3502d26fb139b43b?utm_source=github-new-grad) |
+| **Junior DevOps Engineer**<br>Generative AI, CI/CD, Infrastructure as Code, GCP | Remote (US) | $80K–$92K | today | [View Job](https://jobs.codemind.site/jobs/junior-devops-engineer-6b33e017901182e74c97d0f1?utm_source=github-new-grad) |
+| **Full Stack Developer**<br>HTML, CSS, JavaScript, React | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/full-stack-developer-6b2c578e3502d26fb139b43b?utm_source=github-new-grad) |
 | **Software Engineer Intern**<br>TypeScript, React, Node.js, JavaScript | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/software-engineer-intern-6b2e4c84d51e98e30e5d6537?utm_source=github-new-grad) |
 
-**[Browse All 6,221 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,252 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 
