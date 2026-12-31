@@ -4,15 +4,13 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-new-grad) shows the employer and the link to apply.
 
-3 jobs from the last 14 days, newest first. Updated 2026-12-30 12:00 UTC.
+1 jobs from the last 14 days, newest first. Updated 2026-12-31 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Engineer, Software I**<br>Claude Code, PostgreSQL, MySQL, Kubernetes | Remote (US) | — | today | [View Job](https://jobs.codemind.site/jobs/engineer-software-i-6b34c28d901182e74ca2175f?utm_source=github-new-grad) |
-| **Junior DevOps Engineer**<br>Generative AI, CI/CD, Infrastructure as Code, GCP | Remote (US) | $80K–$92K | today | [View Job](https://jobs.codemind.site/jobs/junior-devops-engineer-6b33e017901182e74c97d0f1?utm_source=github-new-grad) |
-| **Full Stack Developer**<br>HTML, CSS, JavaScript, React | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/full-stack-developer-6b2c578e3502d26fb139b43b?utm_source=github-new-grad) |
+| **Workday Integration Engineer (Remote) 936-1**<br>Workday | Remote (US) | $173K | 1d | [View Job](https://jobs.codemind.site/jobs/workday-integration-engineer-remote-936-1-6b3390ae901182e74c93d4a0?utm_source=github-new-grad) |
 
-**[Browse All 6,188 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 6,108 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 
