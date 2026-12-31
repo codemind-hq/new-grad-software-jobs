@@ -4,13 +4,14 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-new-grad) shows the employer and the link to apply.
 
-1 jobs from the last 14 days, newest first. Updated 2026-12-31 00:00 UTC.
+2 jobs from the last 14 days, newest first. Updated 2026-12-31 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Workday Integration Engineer (Remote) 936-1**<br>Workday | Remote (US) | $173K | 1d | [View Job](https://jobs.codemind.site/jobs/workday-integration-engineer-remote-936-1-6b3390ae901182e74c93d4a0?utm_source=github-new-grad) |
+| **Junior Software Engineer**<br>Secure Coding, OWASP, Java, Oracle | Remote (US) | $55K–$60K | today | [View Job](https://jobs.codemind.site/jobs/junior-software-engineer-6b35c6470d3a83d05f632aee?utm_source=github-new-grad) |
+| **Workday Integration Engineer (Remote) 936-1**<br>Workday | Remote (US) | $173K | 2d | [View Job](https://jobs.codemind.site/jobs/workday-integration-engineer-remote-936-1-6b3390ae901182e74c93d4a0?utm_source=github-new-grad) |
 
-**[Browse All 6,108 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 5,733 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 
