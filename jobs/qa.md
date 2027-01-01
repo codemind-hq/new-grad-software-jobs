@@ -4,11 +4,11 @@
 
 QA / Test jobs open to people in the US: remote, hybrid and on-site.
 
-9 jobs from the last 14 days, newest first. Updated 2027-01-01 00:00 UTC.
+8 jobs from the last 14 days, newest first. Updated 2027-01-01 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Software Engineer, Hardware Test &amp; Automation (Starlink)**<br>SpaceX<br>Python, C, C++, Linux | Redmond, WA · On-site | $140K–$200K | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-hardware-test-automation-starlink-spacex-6b35a9ba0d3a83d05f61f737?utm_source=github-new-grad)<br>[Apply Directly](https://boards.greenhouse.io/spacex/jobs/9003982002?gh_jid=9003982002) |
+| **Software Engineer, Hardware Test &amp; Automation (Starlink)**<br>SpaceX<br>Python, C, C++, Linux | Redmond, WA · On-site | $140K–$200K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-hardware-test-automation-starlink-spacex-6b35a9ba0d3a83d05f61f737?utm_source=github-new-grad)<br>[Apply Directly](https://boards.greenhouse.io/spacex/jobs/9003982002?gh_jid=9003982002) |
 | **Test Engineer 1**<br>Quanta Manufacturing | La Vergne, TN · On-site | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/test-engineer-1-quanta-manufacturing-6b3561350d3a83d05f5ec5e5?utm_source=github-new-grad)<br>[Apply Directly](https://secure.entertimeonline.com/ta/quantamfg.careers?ShowJob=922897858) |
 | **Junior Automation Engineer**<br>Corporate Tools<br>JavaScript, Node.js, Puppeteer, Jest | Spokane, WA · On-site | $55K | 1d | [Details & Match](https://jobs.codemind.site/jobs/junior-automation-engineer-corporate-tools-6b35f48d0d3a83d05f6539da?utm_source=github-new-grad)<br>[Apply Directly](https://www.corporatetools.com/job-postings/engineering-operations/junior-automation-engineer/) |
 | **Software Engineer I**<br>Hpe<br>Python, TCP/IP, Generative AI, LLM | Sunnyvale, CA · Hybrid | $84K–$171K | 8d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-i-hpe-6b2d843ed0714ef64f178937?utm_source=github-new-grad)<br>[Apply Directly](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-3) |
@@ -16,9 +16,8 @@ QA / Test jobs open to people in the US: remote, hybrid and on-site.
 | **Satellite Systems I&amp;T Engineer - HWIL/SWIL (Contract)**<br>Republic Space<br>TCL, Python, Test Automation | Remote (US) | — | 10d | [Details & Match](https://jobs.codemind.site/jobs/satellite-systems-i-t-engineer-hwil-swil-contract-republic-space-6b2a6b0da5c8bde133eb7090?utm_source=github-new-grad)<br>[Apply Directly](https://workforcenow.cloud.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d8a354ba-d4eb-4a2c-8ba6-9aa5bda523fd&jobId=14020) |
 | **Test Engineer I**<br>Avery Dennison<br>SQL Server, DevOps | Little Rock, AR · Hybrid | — | 10d | [Details & Match](https://jobs.codemind.site/jobs/test-engineer-i-avery-dennison-6b298f7c0e9c9bc814661710?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.smartrecruiters.com/AveryDennison/744000168306736-test-engineer-i?oga=true) |
 | **Software Automation Test Intern**<br>Element Biosciences<br>Python, Java, JavaScript, Postman | San Diego, CA · On-site | $25–$40/hr | 13d | [Details & Match](https://jobs.codemind.site/jobs/software-automation-test-intern-element-biosciences-6b25b6584c69666ed381d8ff?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293645004) |
-| **Device Engineer I**<br>Alarm.com<br>Python, Git, Linux, OOP | Tysons, VA · Hybrid | $80K–$100K | 13d | [Details & Match](https://jobs.codemind.site/jobs/device-engineer-i-alarm-com-6b258a3c8b13e76f3b00011c?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/alarmcom/jobs/8967389002) |
 
-**[Browse All 5,707 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 5,575 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 
