@@ -4,14 +4,15 @@
 
 Data Engineering jobs open to people in the US: remote, hybrid and on-site.
 
-17 jobs from the last 14 days, newest first. Updated 2027-01-02 00:00 UTC.
+18 jobs from the last 14 days, newest first. Updated 2027-01-02 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Journeyman Software Developer**<br>Pae<br>AWS, GitLab, AI, Unit Testing | Springfield, VA · On-site | $130K–$170K | 1d | [Details & Match](https://jobs.codemind.site/jobs/journeyman-software-developer-pae-6b368dcf0d3a83d05f6c62ef?utm_source=github-new-grad)<br>[Apply Directly](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-VA-Springfield/Journeyman-Software-Developer_R0179393) |
 | **Data Engineer II**<br>Northwestern Mutual<br>Python, Java, Scala, SQL | Milwaukee · On-site | $89K | 1d | [Details & Match](https://jobs.codemind.site/jobs/data-engineer-ii-northwestern-mutual-6b3686b60d3a83d05f6c0945?utm_source=github-new-grad)<br>[Apply Directly](https://northwesternmutual.wd5.myworkdayjobs.com/CORPORATE-CAREERS/job/Milwaukee-WI-Corporate/Data-Engineer-II_JR-46562-1) |
+| **Analytics Engineer Intern**<br>Shamrock Trading<br>Summer 2027<br>SQL, Data Visualization, Data Modeling, Data Analytics | Overland Park, KS · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/analytics-engineer-intern-shamrock-trading-corporation-6b368f310d3a83d05f6c70a5?utm_source=github-new-grad)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664/apply) |
 | **Power BI Developer**<br>Datavail<br>Power BI, Microsoft Fabric, Power Query | Remote (US) | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/power-bi-developer-datavail-6b3527b8901182e74ca7321f?utm_source=github-new-grad)<br>[Apply Directly](https://eifn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/2059) |
-| **Summer Intern, GeoAI Infrastructure Resilience**<br>DC Water Candidate Experience site<br>Summer 2027<br>Python, GIS, PyTorch, TensorFlow | Washington, DC · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/summer-intern-geoai-infrastructure-resilience-dc-water-candidate-experience-site-6b34f6bc901182e74ca4febd?utm_source=github-new-grad)<br>[Apply Directly](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2411) |
+| **Summer Intern, GeoAI Infrastructure Resilience**<br>DC Water Candidate Experience site<br>Summer 2027<br>Python, GIS, PyTorch, TensorFlow | Washington, DC · On-site | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/summer-intern-geoai-infrastructure-resilience-dc-water-candidate-experience-site-6b34f6bc901182e74ca4febd?utm_source=github-new-grad)<br>[Apply Directly](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2411) |
 | **Intern, Performance Engineering**<br>TerraForm<br>Summer 2027<br>Databricks, Power BI, SQL, Python | New York, NY · On-site | $25/hr | 4d | [Details & Match](https://jobs.codemind.site/jobs/intern-performance-engineering-terraform-6b3289a374d143f44eebfb74?utm_source=github-new-grad)<br>[Apply Directly](https://recruiting.ultipro.com/BRO5000/JobBoard/8a85f2ba-487c-4082-bfb9-ef9393d416f4/OpportunityDetail?opportunityId=5a95900a-03d5-4572-8cd8-3d0e14eae5f8) |
 | **Summer Internship - Data Engineering**<br>Chartway Federal Credit Union<br>Summer 2027<br>SQL Server, Python, Data Warehousing | Virginia Beach, VA · On-site | $18/hr | 8d | [Details & Match](https://jobs.codemind.site/jobs/summer-internship-data-engineering-chartway-federal-credit-union-6b2ef950d51e98e30e64b67a?utm_source=github-new-grad)<br>[Apply Directly](https://chartway.csod.com/ux/ats/careersite/8/home/requisition/2368) |
 | **Data Engineer II**<br>Amazon<br>Data Modeling, SQL, Oracle | Tempe, AZ · On-site | $186K | 9d | [Details & Match](https://jobs.codemind.site/jobs/data-engineer-ii-amazon-6b2c3b847f89e36cd919ff3c?utm_source=github-new-grad)<br>[Apply Directly](https://account.amazon.jobs/jobs/10637005/apply) |
@@ -26,7 +27,7 @@ Data Engineering jobs open to people in the US: remote, hybrid and on-site.
 | **Data Engineering Associate**<br>Eexs<br>Data Pipelines, Snowflake, Azure, Databricks | Des Moines, IA · On-site | $87K–$108K | 11d | [Details & Match](https://jobs.codemind.site/jobs/data-engineering-associate-eexs-6b294d170e9c9bc814627d7d?utm_source=github-new-grad)<br>[Apply Directly](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aldersly/job/42985) |
 | **Engineering Intern – MS/PhD – Infrastructure (Data Foundry)**<br>Motional<br>Python, C++, Go, SQL | Pittsburgh, PA · Hybrid | — | 11d | [Details & Match](https://jobs.codemind.site/jobs/engineering-intern-ms-phd-infrastructure-data-foundry-motional-6b29618b0e9c9bc81463b675?utm_source=github-new-grad)<br>[Apply Directly](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) |
 
-**[Browse All 5,588 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 5,542 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 
