@@ -4,19 +4,18 @@
 
 Frontend jobs open to people in the US: remote, hybrid and on-site.
 
-7 jobs from the last 14 days, newest first. Updated 2027-01-01 12:00 UTC.
+6 jobs from the last 14 days, newest first. Updated 2027-01-02 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Junior Developer Intern**<br>CYLNDR Studios<br>Summer 2027<br>Prototyping | Durham, NY · Hybrid | — | 9d | [Details & Match](https://jobs.codemind.site/jobs/junior-developer-intern-cylndr-studios-6b2bc18b4c179bf5a7d3c5f2?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153) |
+| **Front-End Engineer II**<br>Amazon<br>HTML, CSS, JavaScript, Node.js | New York, NY · On-site | $186K | 2d | [Details & Match](https://jobs.codemind.site/jobs/front-end-engineer-ii-amazon-6b36b47e0d3a83d05f6df627?utm_source=github-new-grad)<br>[Apply Directly](https://account.amazon.jobs/jobs/10639357/apply) |
+| **Junior Developer Intern**<br>CYLNDR Studios<br>Summer 2027<br>Prototyping | Durham, NY · Hybrid | — | 10d | [Details & Match](https://jobs.codemind.site/jobs/junior-developer-intern-cylndr-studios-6b2bc18b4c179bf5a7d3c5f2?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153) |
 | **Front End Developer, Tech and Society - Georgetown University**<br>Georgetown University<br>HTML, CSS, JavaScript, Bootstrap | Washington, DC · Hybrid | $55K–$100K | 10d | [Details & Match](https://jobs.codemind.site/jobs/front-end-developer-tech-and-society-georgetown-university-georgetown-university-6b2bbcd84c179bf5a7d37c6a?utm_source=github-new-grad)<br>[Apply Directly](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/Washington-DC/Front-End-Developer--Tech-and-Society---Georgetown-University_JR28585) |
-| **Front-End Engineer**<br>Amazon<br>JavaScript, HTML, CSS, Angular | Seattle, WA · On-site | $144K–$194K | 10d | [Details & Match](https://jobs.codemind.site/jobs/front-end-engineer-amazon-6b298ef10e9c9bc81466104c?utm_source=github-new-grad)<br>[Apply Directly](https://account.amazon.jobs/jobs/10634457/apply) |
-| **Front End Engineer, Amazon Leo - Deployment &amp; Release Engineering**<br>Amazon<br>JavaScript, HTML, CSS, Angular | Redmond, WA · On-site | $144K–$194K | 11d | [Details & Match](https://jobs.codemind.site/jobs/front-end-engineer-amazon-leo-deployment-release-engineering-amazon-6b29a5ad0e9c9bc814678a84?utm_source=github-new-grad)<br>[Apply Directly](https://account.amazon.jobs/jobs/10634823/apply) |
+| **Front-End Engineer**<br>Amazon<br>JavaScript, HTML, CSS, Angular | Seattle, WA · On-site | $144K–$194K | 11d | [Details & Match](https://jobs.codemind.site/jobs/front-end-engineer-amazon-6b298ef10e9c9bc81466104c?utm_source=github-new-grad)<br>[Apply Directly](https://account.amazon.jobs/jobs/10634457/apply) |
 | **UI/UX Developer**<br>Auria Solutions USA<br>HTML, CSS, JavaScript, TypeScript | Reston, VA · Hybrid | $90K–$110K | 11d | [Details & Match](https://jobs.codemind.site/jobs/ui-ux-developer-auria-solutions-usa-inc-6b29bcdb0e9c9bc81468846c?utm_source=github-new-grad)<br>[Apply Directly](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29ae86b4e1682) |
-| **UI Engineer Intern**<br>Forward<br>Summer 2027<br>JavaScript, TypeScript, CSS, HTML | Santa Clara, CA · On-site | $40/hr | 13d | [Details & Match](https://jobs.codemind.site/jobs/ui-engineer-intern-forward-6b25cea016dcf7dd0ac2df18?utm_source=github-new-grad)<br>[Apply Directly](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) |
-| **Front-End Software Engineering Intern (Summer 27')**<br>Evolv Technologies<br>Summer 2027<br>React, TypeScript, Jira, Confluence | Waltham, MA · Hybrid | $20–$27/hr | 13d | [Details & Match](https://jobs.codemind.site/jobs/front-end-software-engineering-intern-summer-27-evolv-technologies-inc-6b25aeab4c69666ed381897e?utm_source=github-new-grad)<br>[Apply Directly](https://apply.workable.com/evolv-technology/j/164E81E772) |
+| **Front End Engineer, Amazon Leo - Deployment &amp; Release Engineering**<br>Amazon<br>JavaScript, HTML, CSS, Angular | Redmond, WA · On-site | $144K–$194K | 11d | [Details & Match](https://jobs.codemind.site/jobs/front-end-engineer-amazon-leo-deployment-release-engineering-amazon-6b29a5ad0e9c9bc814678a84?utm_source=github-new-grad)<br>[Apply Directly](https://account.amazon.jobs/jobs/10634823/apply) |
 
-**[Browse All 5,575 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
+**[Browse All 5,588 US Entry-Level Jobs →](https://jobs.codemind.site/new-grad?utm_source=github-new-grad)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-new-grad)**
 
 ---
 
